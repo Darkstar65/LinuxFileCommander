@@ -189,7 +189,7 @@
     <message>
         <location filename="../DuplicateFinderDialog.cpp" line="61" />
         <source>Size</source>
-        <translation>Size</translation>
+        <translation>Größe</translation>
     </message>
     <message>
         <location filename="../DuplicateFinderDialog.cpp" line="61" />
@@ -277,85 +277,85 @@
 <context>
     <name>FilePane</name>
     <message>
-        <location filename="../FilePane.cpp" line="122" />
+        <location filename="../FilePane.cpp" line="150" />
         <source>Parent directory</source>
-        <translation>Parent directory</translation>
+        <translation>Übergeordnetes Verzeichnis</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="126" />
+        <location filename="../FilePane.cpp" line="154" />
         <source>Root directory</source>
-        <translation>Root directory</translation>
+        <translation>Wurzelverzeichnis</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="130" />
+        <location filename="../FilePane.cpp" line="158" />
         <source>Sync current path to other pane</source>
-        <translation>Sync current path to other pane</translation>
+        <translation>Aktuellen Pfad ins andere Fenster übernehmen</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="144" />
+        <location filename="../FilePane.cpp" line="172" />
         <source>Name</source>
         <translation>Name</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="144" />
+        <location filename="../FilePane.cpp" line="172" />
         <source>Size</source>
-        <translation>Size</translation>
+        <translation>Größe</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="144" />
+        <location filename="../FilePane.cpp" line="172" />
         <source>Modified</source>
-        <translation>Modified</translation>
+        <translation>Geändert</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="144" />
+        <location filename="../FilePane.cpp" line="172" />
         <source>Permissions</source>
-        <translation>Permissions</translation>
+        <translation>Berechtigungen</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="175" />
+        <location filename="../FilePane.cpp" line="204" />
         <source>Ready</source>
         <translation>Bereit</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="213" />
+        <location filename="../FilePane.cpp" line="242" />
         <source>Home (~)</source>
-        <translation>Home (~)</translation>
-    </message>
-    <message>
-        <location filename="../FilePane.cpp" line="214" />
-        <source>Filesystem (/)</source>
-        <translation>Filesystem (/)</translation>
+        <translation>Persönlicher Ordner (~)</translation>
     </message>
     <message>
         <location filename="../FilePane.cpp" line="243" />
-        <source>Network: %1</source>
-        <translation>Network: %1</translation>
+        <source>Filesystem (/)</source>
+        <translation>Dateisystem (/)</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="400" />
-        <location filename="../FilePane.cpp" line="417" />
+        <location filename="../FilePane.cpp" line="272" />
+        <source>Network: %1</source>
+        <translation>Netzwerk: %1</translation>
+    </message>
+    <message>
+        <location filename="../FilePane.cpp" line="429" />
+        <location filename="../FilePane.cpp" line="446" />
         <source>Rename Error</source>
         <translation>Fehler beim Umbenennen</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="401" />
+        <location filename="../FilePane.cpp" line="430" />
         <source>An item named '%1' already exists.</source>
         <translation>Ein Element mit dem Namen '%1' existiert bereits.</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="418" />
+        <location filename="../FilePane.cpp" line="447" />
         <source>Could not rename '%1' to '%2'.</source>
         <translation>'%1' konnte nicht in '%2' umbenannt werden.</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="730" />
+        <location filename="../FilePane.cpp" line="760" />
         <source>%1 of %2 items selected (%3)</source>
-        <translation>%1 of %2 items selected (%3)</translation>
+        <translation>%1 von %2 Elementen ausgewählt (%3)</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="740" />
+        <location filename="../FilePane.cpp" line="770" />
         <source>Free: %1 of %2 (%3% used)</source>
-        <translation>Free: %1 of %2 (%3% used)</translation>
+        <translation>Frei: %1 von %2 (%3 % belegt)</translation>
     </message>
 </context>
 <context>
@@ -1704,12 +1704,12 @@ Geändert: %5</translation>
     <message>
         <location filename="../SearchDialog.cpp" line="70" />
         <source>Size</source>
-        <translation>Size</translation>
+        <translation>Größe</translation>
     </message>
     <message>
         <location filename="../SearchDialog.cpp" line="70" />
         <source>Modified</source>
-        <translation>Modified</translation>
+        <translation>Geändert</translation>
     </message>
     <message>
         <location filename="../SearchDialog.cpp" line="81" />

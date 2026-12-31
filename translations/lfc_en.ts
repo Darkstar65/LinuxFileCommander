@@ -278,83 +278,83 @@
 <context>
     <name>FilePane</name>
     <message>
-        <location filename="../FilePane.cpp" line="122"/>
+        <location filename="../FilePane.cpp" line="150"/>
         <source>Parent directory</source>
         <translation>Parent directory</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="126"/>
+        <location filename="../FilePane.cpp" line="154"/>
         <source>Root directory</source>
         <translation>Root directory</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="130"/>
+        <location filename="../FilePane.cpp" line="158"/>
         <source>Sync current path to other pane</source>
         <translation>Sync current path to other pane</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="144"/>
+        <location filename="../FilePane.cpp" line="172"/>
         <source>Name</source>
         <translation>Name</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="144"/>
+        <location filename="../FilePane.cpp" line="172"/>
         <source>Size</source>
         <translation>Size</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="144"/>
+        <location filename="../FilePane.cpp" line="172"/>
         <source>Modified</source>
         <translation>Modified</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="144"/>
+        <location filename="../FilePane.cpp" line="172"/>
         <source>Permissions</source>
         <translation>Permissions</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="175"/>
+        <location filename="../FilePane.cpp" line="204"/>
         <source>Ready</source>
         <translation>Ready</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="213"/>
+        <location filename="../FilePane.cpp" line="242"/>
         <source>Home (~)</source>
         <translation>Home (~)</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="214"/>
+        <location filename="../FilePane.cpp" line="243"/>
         <source>Filesystem (/)</source>
         <translation>Filesystem (/)</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="243"/>
+        <location filename="../FilePane.cpp" line="272"/>
         <source>Network: %1</source>
         <translation>Network: %1</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="400"/>
-        <location filename="../FilePane.cpp" line="417"/>
+        <location filename="../FilePane.cpp" line="429"/>
+        <location filename="../FilePane.cpp" line="446"/>
         <source>Rename Error</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="401"/>
+        <location filename="../FilePane.cpp" line="430"/>
         <source>An item named &apos;%1&apos; already exists.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="418"/>
+        <location filename="../FilePane.cpp" line="447"/>
         <source>Could not rename &apos;%1&apos; to &apos;%2&apos;.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="730"/>
+        <location filename="../FilePane.cpp" line="760"/>
         <source>%1 of %2 items selected (%3)</source>
         <translation>%1 of %2 items selected (%3)</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="740"/>
+        <location filename="../FilePane.cpp" line="770"/>
         <source>Free: %1 of %2 (%3% used)</source>
         <translation>Free: %1 of %2 (%3% used)</translation>
     </message>
