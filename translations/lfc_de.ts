@@ -149,42 +149,42 @@
         <location filename="../DuplicateFinderDialog.cpp" line="19" />
         <location filename="../DuplicateFinderDialog.cpp" line="246" />
         <source>Duplicate Finder</source>
-        <translation>Duplicate Finder</translation>
+        <translation>Duplikat-Finder</translation>
     </message>
     <message>
         <location filename="../DuplicateFinderDialog.cpp" line="36" />
         <source>Directory:</source>
-        <translation>Directory:</translation>
+        <translation>Verzeichnis:</translation>
     </message>
     <message>
         <location filename="../DuplicateFinderDialog.cpp" line="42" />
         <source>Include subdirectories</source>
-        <translation>Include subdirectories</translation>
+        <translation>Unterordner einbeziehen</translation>
     </message>
     <message>
         <location filename="../DuplicateFinderDialog.cpp" line="44" />
         <source>Ignore empty files (0 bytes)</source>
-        <translation>Ignore empty files (0 bytes)</translation>
+        <translation>Leere Dateien ignorieren (0 Bytes)</translation>
     </message>
     <message>
         <location filename="../DuplicateFinderDialog.cpp" line="47" />
         <source>Scan for Duplicates</source>
-        <translation>Scan for Duplicates</translation>
+        <translation>Nach Duplikaten suchen</translation>
     </message>
     <message>
         <location filename="../DuplicateFinderDialog.cpp" line="49" />
         <source>Stop</source>
-        <translation>Stop</translation>
+        <translation>Stopp</translation>
     </message>
     <message>
         <location filename="../DuplicateFinderDialog.cpp" line="61" />
         <source>File Name</source>
-        <translation>File Name</translation>
+        <translation>Dateiname</translation>
     </message>
     <message>
         <location filename="../DuplicateFinderDialog.cpp" line="61" />
         <source>Path</source>
-        <translation>Path</translation>
+        <translation>Pfad</translation>
     </message>
     <message>
         <location filename="../DuplicateFinderDialog.cpp" line="61" />
@@ -194,7 +194,7 @@
     <message>
         <location filename="../DuplicateFinderDialog.cpp" line="61" />
         <source>SHA-256 Hash</source>
-        <translation>SHA-256 Hash</translation>
+        <translation>SHA-256-Hash</translation>
     </message>
     <message>
         <location filename="../DuplicateFinderDialog.cpp" line="74" />
@@ -204,12 +204,12 @@
     <message>
         <location filename="../DuplicateFinderDialog.cpp" line="75" />
         <source>Select All Duplicates (Keep First)</source>
-        <translation>Select All Duplicates (Keep First)</translation>
+        <translation>Alle Duplikate markieren (Erstes behalten)</translation>
     </message>
     <message>
         <location filename="../DuplicateFinderDialog.cpp" line="77" />
         <source>Delete Selected</source>
-        <translation>Delete Selected</translation>
+        <translation>Markierte löschen</translation>
     </message>
     <message>
         <location filename="../DuplicateFinderDialog.cpp" line="79" />
@@ -261,7 +261,7 @@
     <message>
         <location filename="../DuplicateFinderDialog.cpp" line="299" />
         <source>Confirm Deletion</source>
-        <translation>Confirm Deletion</translation>
+        <translation>Löschen bestätigen</translation>
     </message>
     <message>
         <location filename="../DuplicateFinderDialog.cpp" line="300" />
@@ -917,7 +917,7 @@ Möchtest du die Änderung speichern?</translation>
         <location filename="../MainWindow.cpp" line="353" />
         <location filename="../MainWindow.cpp" line="354" />
         <source>Über Linux FileCommander</source>
-        <translation>&amp;Über Linux FileCommander</translation>
+        <translation>Über Linux FileCommander</translation>
     </message>
     <message>
         <location filename="../MainWindow.cpp" line="355" />
@@ -1669,7 +1669,7 @@ Geändert: %5</translation>
     <message>
         <location filename="../SearchDialog.cpp" line="50" />
         <source>Directory:</source>
-        <translation>Directory:</translation>
+        <translation>Verzeichnis:</translation>
     </message>
     <message>
         <location filename="../SearchDialog.cpp" line="51" />
@@ -1684,7 +1684,7 @@ Geändert: %5</translation>
     <message>
         <location filename="../SearchDialog.cpp" line="57" />
         <source>Include subdirectories</source>
-        <translation>Include subdirectories</translation>
+        <translation>Unterordner einbeziehen</translation>
     </message>
     <message>
         <location filename="../SearchDialog.cpp" line="59" />
@@ -1699,7 +1699,7 @@ Geändert: %5</translation>
     <message>
         <location filename="../SearchDialog.cpp" line="70" />
         <source>Path</source>
-        <translation>Path</translation>
+        <translation>Pfad</translation>
     </message>
     <message>
         <location filename="../SearchDialog.cpp" line="70" />
@@ -1724,7 +1724,7 @@ Geändert: %5</translation>
     <message>
         <location filename="../SearchDialog.cpp" line="84" />
         <source>Stop</source>
-        <translation>Stop</translation>
+        <translation>Stopp</translation>
     </message>
     <message>
         <location filename="../SearchDialog.cpp" line="86" />
@@ -1934,7 +1934,7 @@ Geändert: %5</translation>
     <message>
         <location filename="../VideoViewerDialog.cpp" line="90" />
         <source>Stop</source>
-        <translation>Stop</translation>
+        <translation>Stopp</translation>
     </message>
     <message>
         <location filename="../VideoViewerDialog.cpp" line="91" />
