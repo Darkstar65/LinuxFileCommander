@@ -1,0 +1,18 @@
+<RCC>
+    <qresource prefix="/">
+        <file>appicon.svg</file>
+    </qresource>
+        <qresource prefix="/i18n">
+        <file alias="lfc_de.qm">translations/lfc_de.qm</file>
+        <file alias="lfc_en.qm">translations/lfc_en.qm</file>
+        <file alias="lfc_fr.qm">translations/lfc_fr.qm</file>
+        <file alias="lfc_es.qm">translations/lfc_es.qm</file>
+        <file alias="lfc_pt.qm">translations/lfc_pt.qm</file>
+        <file alias="lfc_he.qm">translations/lfc_he.qm</file>
+        <file alias="lfc_zh_CN.qm">translations/lfc_zh_CN.qm</file>
+        <file alias="lfc_ja.qm">translations/lfc_ja.qm</file>
+    </qresource>
+
+</RCC>
+
+

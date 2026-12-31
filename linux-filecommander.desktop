@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Linux FileCommander
+Comment=Zwei-Fenster-Dateimanager mit Foto- & Videobetrachter, Duplikat-Finder und Grafikkonvertierung
+Exec=LinuxFileCommander
+Icon=linux-filecommander
+Terminal=false
+Categories=Utility;FileManager;System;

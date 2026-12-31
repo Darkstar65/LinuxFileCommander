@@ -1,0 +1,1980 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TS version="2.1" language="he_IL">
+<context>
+    <name>AddressBookDialog</name>
+    <message>
+        <location filename="../AddressBookDialog.cpp" line="18" />
+        <source>Address Book</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../AddressBookDialog.cpp" line="45" />
+        <source>Search:</source>
+        <translation>חיפוש:</translation>
+    </message>
+    <message>
+        <location filename="../AddressBookDialog.cpp" line="47" />
+        <source>Filter by name, city, phone or email...</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../AddressBookDialog.cpp" line="56" />
+        <source>Last Name</source>
+        <translation>שם משפחה</translation>
+    </message>
+    <message>
+        <location filename="../AddressBookDialog.cpp" line="56" />
+        <source>First Name</source>
+        <translation>שם פרטי</translation>
+    </message>
+    <message>
+        <location filename="../AddressBookDialog.cpp" line="56" />
+        <source>City</source>
+        <translation>עיר</translation>
+    </message>
+    <message>
+        <location filename="../AddressBookDialog.cpp" line="56" />
+        <source>Phone</source>
+        <translation>טלפון</translation>
+    </message>
+    <message>
+        <location filename="../AddressBookDialog.cpp" line="56" />
+        <source>Email</source>
+        <translation>דוא"ל</translation>
+    </message>
+    <message>
+        <location filename="../AddressBookDialog.cpp" line="68" />
+        <source>Contact Details</source>
+        <translation>פרטי איש קשר</translation>
+    </message>
+    <message>
+        <location filename="../AddressBookDialog.cpp" line="90" />
+        <source>First Name:</source>
+        <translation>שם פרטי:</translation>
+    </message>
+    <message>
+        <location filename="../AddressBookDialog.cpp" line="91" />
+        <source>Last Name:</source>
+        <translation>שם משפחה:</translation>
+    </message>
+    <message>
+        <location filename="../AddressBookDialog.cpp" line="92" />
+        <source>Street / No.:</source>
+        <translation>רחוב / מס':</translation>
+    </message>
+    <message>
+        <location filename="../AddressBookDialog.cpp" line="93" />
+        <source>ZIP / City:</source>
+        <translation>מיקוד / עיר:</translation>
+    </message>
+    <message>
+        <location filename="../AddressBookDialog.cpp" line="94" />
+        <source>Phone:</source>
+        <translation>טלפון:</translation>
+    </message>
+    <message>
+        <location filename="../AddressBookDialog.cpp" line="95" />
+        <source>Mobile:</source>
+        <translation>נייד:</translation>
+    </message>
+    <message>
+        <location filename="../AddressBookDialog.cpp" line="96" />
+        <source>Email:</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../AddressBookDialog.cpp" line="97" />
+        <source>Notes:</source>
+        <translation>הערות:</translation>
+    </message>
+    <message>
+        <location filename="../AddressBookDialog.cpp" line="103" />
+        <source>Neu</source>
+        <translation>חדש</translation>
+    </message>
+    <message>
+        <location filename="../AddressBookDialog.cpp" line="104" />
+        <source>Save</source>
+        <translation>שמור</translation>
+    </message>
+    <message>
+        <location filename="../AddressBookDialog.cpp" line="105" />
+        <source>Delete</source>
+        <translation>מחק</translation>
+    </message>
+    <message>
+        <location filename="../AddressBookDialog.cpp" line="106" />
+        <source>Close</source>
+        <translation>סגור</translation>
+    </message>
+    <message>
+        <location filename="../AddressBookDialog.cpp" line="139" />
+        <location filename="../AddressBookDialog.cpp" line="161" />
+        <source>Database Error</source>
+        <translation>שגיאת מסד נתונים</translation>
+    </message>
+    <message>
+        <location filename="../AddressBookDialog.cpp" line="140" />
+        <source>Could not open the SQLite database:
+%1</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../AddressBookDialog.cpp" line="162" />
+        <source>Could not create table:
+%1</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../AddressBookDialog.cpp" line="300" />
+        <source>Error Saving</source>
+        <translation>שגיאה בשמירה</translation>
+    </message>
+    <message>
+        <location filename="../AddressBookDialog.cpp" line="316" />
+        <source>Delete Contact</source>
+        <translation>מחק איש קשר</translation>
+    </message>
+    <message>
+        <location filename="../AddressBookDialog.cpp" line="316" />
+        <source>Are you sure you want to delete this contact?</source>
+        <translation type="unfinished" />
+    </message>
+</context>
+<context>
+    <name>DuplicateFinderDialog</name>
+    <message>
+        <location filename="../DuplicateFinderDialog.cpp" line="19" />
+        <location filename="../DuplicateFinderDialog.cpp" line="246" />
+        <source>Duplicate Finder</source>
+        <translation>איתור קבצים כפולים</translation>
+    </message>
+    <message>
+        <location filename="../DuplicateFinderDialog.cpp" line="36" />
+        <source>Directory:</source>
+        <translation>תיקייה:</translation>
+    </message>
+    <message>
+        <location filename="../DuplicateFinderDialog.cpp" line="42" />
+        <source>Include subdirectories</source>
+        <translation>כלול תיקיות משנה</translation>
+    </message>
+    <message>
+        <location filename="../DuplicateFinderDialog.cpp" line="44" />
+        <source>Ignore empty files (0 bytes)</source>
+        <translation>התעלם מקבצים ריקים (0 בתים)</translation>
+    </message>
+    <message>
+        <location filename="../DuplicateFinderDialog.cpp" line="47" />
+        <source>Scan for Duplicates</source>
+        <translation>סרוק כפילויות</translation>
+    </message>
+    <message>
+        <location filename="../DuplicateFinderDialog.cpp" line="49" />
+        <source>Stop</source>
+        <translation>עצור</translation>
+    </message>
+    <message>
+        <location filename="../DuplicateFinderDialog.cpp" line="61" />
+        <source>File Name</source>
+        <translation>שם קובץ</translation>
+    </message>
+    <message>
+        <location filename="../DuplicateFinderDialog.cpp" line="61" />
+        <source>Path</source>
+        <translation>נתיב</translation>
+    </message>
+    <message>
+        <location filename="../DuplicateFinderDialog.cpp" line="61" />
+        <source>Size</source>
+        <translation>גודל</translation>
+    </message>
+    <message>
+        <location filename="../DuplicateFinderDialog.cpp" line="61" />
+        <source>SHA-256 Hash</source>
+        <translation>חתימת SHA-256</translation>
+    </message>
+    <message>
+        <location filename="../DuplicateFinderDialog.cpp" line="74" />
+        <source>Ready</source>
+        <translation>מוכן</translation>
+    </message>
+    <message>
+        <location filename="../DuplicateFinderDialog.cpp" line="75" />
+        <source>Select All Duplicates (Keep First)</source>
+        <translation>בחר כפילויות (שמור ראשון)</translation>
+    </message>
+    <message>
+        <location filename="../DuplicateFinderDialog.cpp" line="77" />
+        <source>Delete Selected</source>
+        <translation>מחק נבחרים</translation>
+    </message>
+    <message>
+        <location filename="../DuplicateFinderDialog.cpp" line="79" />
+        <source>Close</source>
+        <translation>סגור</translation>
+    </message>
+    <message>
+        <location filename="../DuplicateFinderDialog.cpp" line="125" />
+        <location filename="../DuplicateFinderDialog.cpp" line="294" />
+        <source>Notice</source>
+        <translation>הודעה</translation>
+    </message>
+    <message>
+        <location filename="../DuplicateFinderDialog.cpp" line="125" />
+        <source>Directory not found.</source>
+        <translation>התיקייה לא נמצאה.</translation>
+    </message>
+    <message>
+        <location filename="../DuplicateFinderDialog.cpp" line="140" />
+        <source>Collecting files...</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../DuplicateFinderDialog.cpp" line="194" />
+        <source>Hashing file %1 of %2...</source>
+        <translation>מחשב חתימה %1 מתוך %2...</translation>
+    </message>
+    <message>
+        <location filename="../DuplicateFinderDialog.cpp" line="217" />
+        <source>Group %1 (%2 files)</source>
+        <translation>קבוצה %1 (%2 קבצים)</translation>
+    </message>
+    <message>
+        <location filename="../DuplicateFinderDialog.cpp" line="245" />
+        <location filename="../DuplicateFinderDialog.cpp" line="246" />
+        <source>No duplicate files found.</source>
+        <translation>לא נמצאו קבצים כפולים.</translation>
+    </message>
+    <message>
+        <location filename="../DuplicateFinderDialog.cpp" line="250" />
+        <source>%1 duplicate group(s) found.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../DuplicateFinderDialog.cpp" line="294" />
+        <source>Please select the duplicate files you want to delete.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../DuplicateFinderDialog.cpp" line="299" />
+        <source>Confirm Deletion</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../DuplicateFinderDialog.cpp" line="300" />
+        <source>Permanently delete %1 selected duplicate file(s)?</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../DuplicateFinderDialog.cpp" line="321" />
+        <source>%1 duplicate file(s) deleted.</source>
+        <translation type="unfinished" />
+    </message>
+</context>
+<context>
+    <name>FilePane</name>
+    <message>
+        <location filename="../FilePane.cpp" line="122" />
+        <source>Parent directory</source>
+        <translation>תיקיית אב</translation>
+    </message>
+    <message>
+        <location filename="../FilePane.cpp" line="126" />
+        <source>Root directory</source>
+        <translation>תיקיית שורש</translation>
+    </message>
+    <message>
+        <location filename="../FilePane.cpp" line="130" />
+        <source>Sync current path to other pane</source>
+        <translation>סנכרן נתיב נוכחי לחלונית השנייה</translation>
+    </message>
+    <message>
+        <location filename="../FilePane.cpp" line="144" />
+        <source>Name</source>
+        <translation>שם</translation>
+    </message>
+    <message>
+        <location filename="../FilePane.cpp" line="144" />
+        <source>Size</source>
+        <translation>גודל</translation>
+    </message>
+    <message>
+        <location filename="../FilePane.cpp" line="144" />
+        <source>Modified</source>
+        <translation>תאריך שינוי</translation>
+    </message>
+    <message>
+        <location filename="../FilePane.cpp" line="144" />
+        <source>Permissions</source>
+        <translation>הרשאות</translation>
+    </message>
+    <message>
+        <location filename="../FilePane.cpp" line="175" />
+        <source>Ready</source>
+        <translation>מוכן</translation>
+    </message>
+    <message>
+        <location filename="../FilePane.cpp" line="213" />
+        <source>Home (~)</source>
+        <translation>תיקיית הבית (~)</translation>
+    </message>
+    <message>
+        <location filename="../FilePane.cpp" line="214" />
+        <source>Filesystem (/)</source>
+        <translation>מערכת קבצים (/)</translation>
+    </message>
+    <message>
+        <location filename="../FilePane.cpp" line="243" />
+        <source>Network: %1</source>
+        <translation>רשת: %1</translation>
+    </message>
+    <message>
+        <location filename="../FilePane.cpp" line="400" />
+        <location filename="../FilePane.cpp" line="417" />
+        <source>Rename Error</source>
+        <translation>שגיאת שינוי שם</translation>
+    </message>
+    <message>
+        <location filename="../FilePane.cpp" line="401" />
+        <source>An item named '%1' already exists.</source>
+        <translation>פריט בשם '%1' כבר קיים.</translation>
+    </message>
+    <message>
+        <location filename="../FilePane.cpp" line="418" />
+        <source>Could not rename '%1' to '%2'.</source>
+        <translation>לא ניתן לשנות את השם של '%1' ל-'%2'.</translation>
+    </message>
+    <message>
+        <location filename="../FilePane.cpp" line="730" />
+        <source>%1 of %2 items selected (%3)</source>
+        <translation>%1 מתוך %2 פריטים נבחרו (%3)</translation>
+    </message>
+    <message>
+        <location filename="../FilePane.cpp" line="740" />
+        <source>Free: %1 of %2 (%3% used)</source>
+        <translation>פנוי: %1 מתוך %2 (%3% בשימוש)</translation>
+    </message>
+</context>
+<context>
+    <name>ImageConverterDialog</name>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="30" />
+        <source>Grafikkonvertierung</source>
+        <translation>המרת תמונות</translation>
+    </message>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="63" />
+        <source>Quellverzeichnis:</source>
+        <translation>תיקיית מקור:</translation>
+    </message>
+    <message>
+        <source>Datei(n):</source>
+        <translation type="vanished">קובץ/ים:</translation>
+    </message>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="74" />
+        <source>Zielverzeichnis:</source>
+        <translation>תיקיית יעד:</translation>
+    </message>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="135" />
+        <source>Dateioptionen</source>
+        <translation>אפשרויות קובץ</translation>
+    </message>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="138" />
+        <source>Dateien umbenennen</source>
+        <translation>שנה שמות קבצים</translation>
+    </message>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="137" />
+        <source>Dateien ueberschreiben</source>
+        <translation>דרוס קבצים</translation>
+    </message>
+    <message>
+        <source>Pfad anlegen</source>
+        <translation type="vanished">צור נתיב</translation>
+    </message>
+    <message>
+        <source>Quellverzeichnis einbeziehen</source>
+        <translation type="vanished">כלול תיקיית מקור</translation>
+    </message>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="111" />
+        <location filename="../ImageConverterDialog.cpp" line="192" />
+        <location filename="../ImageConverterDialog.cpp" line="296" />
+        <source>Keine Vorschau</source>
+        <translation>אין תצוגה מקדימה</translation>
+    </message>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="128" />
+        <source>Zielformat:</source>
+        <translation>פורמט יעד:</translation>
+    </message>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="66" />
+        <source>Neu einlesen</source>
+        <translation>טען מחדש</translation>
+    </message>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="153" />
+        <source>Bereit</source>
+        <translation>מוכן</translation>
+    </message>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="154" />
+        <location filename="../ImageConverterDialog.cpp" line="450" />
+        <source>Konvertieren starten</source>
+        <translation>התחל המרה</translation>
+    </message>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="356" />
+        <source>Zielverzeichnis konnte nicht erstellt werden.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="369" />
+        <source>Anhalten</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <source>Beenden</source>
+        <translation type="obsolete">יציאה</translation>
+    </message>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="229" />
+        <source>Quellverzeichnis wählen</source>
+        <translation>בחר תיקיית מקור</translation>
+    </message>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="243" />
+        <source>Zielverzeichnis waehlen</source>
+        <translation>בחר תיקיית יעד</translation>
+    </message>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="219" />
+        <source>%1 Dateien gefunden</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="65" />
+        <location filename="../ImageConverterDialog.cpp" line="76" />
+        <source>Browse...</source>
+        <translation>עיון...</translation>
+    </message>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="83" />
+        <source>File mask:</source>
+        <translation type="unfinished">מסכת קבצים:</translation>
+    </message>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="88" />
+        <source>Select All</source>
+        <translation>בחר הכל</translation>
+    </message>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="89" />
+        <source>Select None</source>
+        <translation>בטל בחירה</translation>
+    </message>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="90" />
+        <location filename="../ImageConverterDialog.cpp" line="109" />
+        <source>Vorschau</source>
+        <translation>תצוגה מקדימה</translation>
+    </message>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="155" />
+        <source>Close</source>
+        <translation>סגור</translation>
+    </message>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="199" />
+        <source>Directory not found.</source>
+        <translation type="unfinished">התיקייה לא נמצאה.</translation>
+    </message>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="271" />
+        <source>Vorschau deaktiviert</source>
+        <translation>תצוגה מקדימה מושבתת</translation>
+    </message>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="308" />
+        <source>Bild nicht lesbar</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="336" />
+        <location filename="../ImageConverterDialog.cpp" line="350" />
+        <source>Hinweis</source>
+        <translation>הודעה</translation>
+    </message>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="350" />
+        <source>Bitte waehle mindestens eine Datei zur Konvertierung aus.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="356" />
+        <source>Fehler</source>
+        <translation>שגיאה</translation>
+    </message>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="336" />
+        <source>Bitte gib ein Zielverzeichnis an.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="384" />
+        <source>Konvertiere (%1/%2): %3</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="457" />
+        <source>Abgebrochen (%1 konvertiert)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="461" />
+        <source>Fertig: %1 konvertiert, %2 Fehler</source>
+        <translation>הושלם: %1 הומרו, %2 שגיאות</translation>
+    </message>
+    <message>
+        <location filename="../ImageConverterDialog.cpp" line="330" />
+        <source>Wird angehalten...</source>
+        <translation>עוצר...</translation>
+    </message>
+</context>
+<context>
+    <name>ImageViewerDialog</name>
+    <message>
+        <location filename="../ImageViewerDialog.cpp" line="24" />
+        <source>Image Viewer</source>
+        <translation>מציג תמונות</translation>
+    </message>
+    <message>
+        <location filename="../ImageViewerDialog.cpp" line="51" />
+        <location filename="../ImageViewerDialog.cpp" line="200" />
+        <source>No images found in this directory.</source>
+        <translation>לא נמצאו תמונות בתיקייה זו.</translation>
+    </message>
+    <message>
+        <location filename="../ImageViewerDialog.cpp" line="81" />
+        <source>Ready</source>
+        <translation>מוכן</translation>
+    </message>
+    <message>
+        <location filename="../ImageViewerDialog.cpp" line="87" />
+        <source>&lt;&lt; Previous</source>
+        <translation>&lt;&lt; הקודם</translation>
+    </message>
+    <message>
+        <location filename="../ImageViewerDialog.cpp" line="88" />
+        <source>Next &gt;&gt;</source>
+        <translation>הבא &gt;&gt;</translation>
+    </message>
+    <message>
+        <location filename="../ImageViewerDialog.cpp" line="89" />
+        <source>Zoom +</source>
+        <translation>הגדל +</translation>
+    </message>
+    <message>
+        <location filename="../ImageViewerDialog.cpp" line="90" />
+        <source>Zoom -</source>
+        <translation>הקטן -</translation>
+    </message>
+    <message>
+        <location filename="../ImageViewerDialog.cpp" line="91" />
+        <source>Fit to Window</source>
+        <translation>התאם לחלון</translation>
+    </message>
+    <message>
+        <location filename="../ImageViewerDialog.cpp" line="92" />
+        <source>100%</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ImageViewerDialog.cpp" line="93" />
+        <source>Rotate Left</source>
+        <translation>סובב שמאלה</translation>
+    </message>
+    <message>
+        <location filename="../ImageViewerDialog.cpp" line="94" />
+        <source>Rotate Right</source>
+        <translation>סובב ימינה</translation>
+    </message>
+    <message>
+        <location filename="../ImageViewerDialog.cpp" line="95" />
+        <location filename="../ImageViewerDialog.cpp" line="385" />
+        <source>Slideshow</source>
+        <translation>מצגת</translation>
+    </message>
+    <message>
+        <location filename="../ImageViewerDialog.cpp" line="100" />
+        <source> s</source>
+        <translation> שנ'</translation>
+    </message>
+    <message>
+        <location filename="../ImageViewerDialog.cpp" line="101" />
+        <source>Slideshow interval in seconds</source>
+        <translation>מרווח מצגת בשניות</translation>
+    </message>
+    <message>
+        <location filename="../ImageViewerDialog.cpp" line="104" />
+        <source>Fullscreen (F11)</source>
+        <translation>מסך מלא (F11)</translation>
+    </message>
+    <message>
+        <location filename="../ImageViewerDialog.cpp" line="105" />
+        <source>Close</source>
+        <translation>סגור</translation>
+    </message>
+    <message>
+        <location filename="../ImageViewerDialog.cpp" line="220" />
+        <source>Could not load image: %1</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ImageViewerDialog.cpp" line="229" />
+        <source>Image Viewer - %1 (%2 / %3)</source>
+        <translation>מציג תמונות - %1 (%2 / %3)</translation>
+    </message>
+    <message>
+        <location filename="../ImageViewerDialog.cpp" line="234" />
+        <source>%1 | %2 x %3 px | %4 KB</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ImageViewerDialog.cpp" line="390" />
+        <source>Stop Slideshow</source>
+        <translation>עצור מצגת</translation>
+    </message>
+    <message>
+        <location filename="../ImageViewerDialog.cpp" line="519" />
+        <source>Änderungen speichern</source>
+        <translation>שמור שינויים</translation>
+    </message>
+    <message>
+        <location filename="../ImageViewerDialog.cpp" line="520" />
+        <source>Das Bild '%1' wurde gedreht.
+Möchtest du die Änderung speichern?</source>
+        <translation>התמונה '%1' סובבה.
+האם ברצונך לשמור את השינויים?</translation>
+    </message>
+    <message>
+        <location filename="../ImageViewerDialog.cpp" line="537" />
+        <source>Fehler</source>
+        <translation type="unfinished">שגיאה</translation>
+    </message>
+    <message>
+        <location filename="../ImageViewerDialog.cpp" line="538" />
+        <source>Das Bild '%1' konnte nicht gespeichert werden.</source>
+        <translation>לא ניתן לשמור את התמונה '%1'.</translation>
+    </message>
+</context>
+<context>
+    <name>MainWindow</name>
+    <message>
+        <location filename="../MainWindow.cpp" line="72" />
+        <source>Job running</source>
+        <translation>המשימה פועלת</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="73" />
+        <source>A file operation is still running. Really exit?</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="111" />
+        <source>Alle markieren</source>
+        <translation>בחר הכל</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="112" />
+        <location filename="../MainWindow.cpp" line="277" />
+        <source>Auswahl umkehren</source>
+        <translation>הפוך בחירה</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="114" />
+        <source>Dateisuche (z. B. *.pdf)...</source>
+        <translation>חיפוש מהיר (לדוגמה *.pdf)...</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="115" />
+        <source>Suchen</source>
+        <translation>חפש</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="116" />
+        <source>Systray</source>
+        <translation>מגש מערכת</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="131" />
+        <location filename="../MainWindow.cpp" line="263" />
+        <location filename="../MainWindow.cpp" line="542" />
+        <source>F4 Editieren</source>
+        <translation>F4 ערוך</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="132" />
+        <location filename="../MainWindow.cpp" line="264" />
+        <location filename="../MainWindow.cpp" line="544" />
+        <source>F5 Kopieren</source>
+        <translation>F5 העתק</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="133" />
+        <source>F6 Verschieben/Umb.</source>
+        <translation>F6 העבר/שנה שם</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="134" />
+        <source>F7 Verzeichnis</source>
+        <translation>F7 תיקייה</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="135" />
+        <location filename="../MainWindow.cpp" line="267" />
+        <location filename="../MainWindow.cpp" line="546" />
+        <source>F8 Löschen</source>
+        <translation>F8 מחק</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="136" />
+        <location filename="../MainWindow.cpp" line="268" />
+        <source>F9 Neue Datei</source>
+        <translation>F9 קובץ חדש</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="137" />
+        <location filename="../MainWindow.cpp" line="270" />
+        <location filename="../MainWindow.cpp" line="548" />
+        <source>F10 Packen</source>
+        <translation>F10 דחוס</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="138" />
+        <location filename="../MainWindow.cpp" line="271" />
+        <location filename="../MainWindow.cpp" line="549" />
+        <source>F11 Entpacken</source>
+        <translation>F11 חלץ</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="139" />
+        <source>Anhalten Alt+H</source>
+        <translation>עצור Alt+H</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="198" />
+        <source>Shutdown nach Job</source>
+        <translation>כיבוי בסיום המשימה</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="205" />
+        <source>Bereit</source>
+        <translation>מוכן</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="258" />
+        <source>&amp;Datei</source>
+        <translation>&amp;קובץ</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="262" />
+        <location filename="../MainWindow.cpp" line="541" />
+        <source>F3 Ansehen</source>
+        <translation>F3 הצג</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="265" />
+        <location filename="../MainWindow.cpp" line="545" />
+        <source>F6 Verschieben/Umbenennen</source>
+        <translation>F6 העבר/שנה שם</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="266" />
+        <source>F7 Neues Verzeichnis</source>
+        <translation>F7 תיקייה חדשה</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="273" />
+        <location filename="../MainWindow.cpp" line="381" />
+        <source>Beenden</source>
+        <translation>יציאה</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="275" />
+        <source>&amp;Markieren</source>
+        <translation>&amp;בחירה</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="276" />
+        <source>Alle auswählen</source>
+        <translation>בחר הכל</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="279" />
+        <location filename="../MainWindow.cpp" line="1318" />
+        <source>Verzeichnisse vergleichen</source>
+        <translation>השווה תיקיות</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="282" />
+        <source>&amp;Befehle</source>
+        <translation>&amp;פקודות</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="283" />
+        <source>Dateien suchen...</source>
+        <translation>חיפוש קבצים...</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="284" />
+        <source>Netzlaufwerk / SFTP verbinden...</source>
+        <translation>חיבור כונן רשת / SFTP...</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="285" />
+        <location filename="../MainWindow.cpp" line="565" />
+        <source>Pfad in Zwischenablage kopieren</source>
+        <translation>העתק נתיב ללוח</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="286" />
+        <location filename="../MainWindow.cpp" line="566" />
+        <source>Eigenschaften...</source>
+        <translation>מאפיינים...</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="288" />
+        <source>&amp;Ansicht</source>
+        <translation>&amp;תצוגה</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="291" />
+        <source>Theme: Hell (Standard)</source>
+        <translation>ערכת נושא: בהיר (ברירת מחדל)</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="295" />
+        <source>Theme: Dunkel (Dark Mode)</source>
+        <translation>ערכת נושא: כהה (Dark Mode)</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="298" />
+        <source>Theme: Klassisch (Blau)</source>
+        <translation>ערכת נושא: קלאסי (כחול)</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="309" />
+        <source>Integriertes Terminal</source>
+        <translation>מסוף משולב</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="313" />
+        <source>Language</source>
+        <translation>שפה</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="323" />
+        <source>System Default</source>
+        <translation>שפת מערכת (אוטומטי)</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="344" />
+        <source>&amp;Extras</source>
+        <translation>&amp;כלים</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="345" />
+        <source>Fotobetrachter / Diashow...</source>
+        <translation>מציג תמונות / מצגת...</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="346" />
+        <source>Videobetrachter...</source>
+        <translation>נגן וידאו...</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="347" />
+        <source>Grafikkonvertierung...</source>
+        <translation>המרת תמונות באצווה...</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="348" />
+        <source>Duplikat-Finder...</source>
+        <translation>איתור קבצים כפולים...</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="350" />
+        <source>Shutdown-Timer...</source>
+        <translation>טיימר כיבוי...</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="351" />
+        <source>Adressverwaltung...</source>
+        <translation>ספר כתובות...</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="352" />
+        <source>&amp;Hilfe</source>
+        <translation>&amp;עזרה</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="353" />
+        <location filename="../MainWindow.cpp" line="354" />
+        <source>Über Linux FileCommander</source>
+        <translation>&amp;אודות Linux FileCommander</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="355" />
+        <source>Linux FileCommander (C++17 / Qt 6)
+Zwei-Fenster-Dateimanager mit Foto- und Videobetrachter,
+Duplikat-Finder, Grafikkonvertierung und Shutdown-Timer.</source>
+        <translation>Linux FileCommander (C++17 / Qt 6)
+מנהל קבצים כפול-חלוניות עם מציג תמונות ונגן וידאו,
+איתור כפילויות, המרת תמונות באצווה וטיימר כיבוי.</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="376" />
+        <source>Wiederherstellen</source>
+        <translation>שחזר</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="471" />
+        <source>Language changed</source>
+        <translation>השפה שונתה</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="472" />
+        <source>The language setting has been saved.
+Restart Linux FileCommander now to apply the new language?</source>
+        <translation>הגדרת השפה נשמרה.
+האם להפעיל מחדש את Linux FileCommander כעת כדי להחיל את השפה החדשה?</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="554" />
+        <source>Extras</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="555" />
+        <source>Fotobetrachter</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="556" />
+        <source>Videobetrachter</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="557" />
+        <source>Grafikkonvertierung</source>
+        <translation type="unfinished">המרת תמונות</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="558" />
+        <source>Duplikat-Finder</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="560" />
+        <source>Adressbuch</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="561" />
+        <source>Netzlaufwerk verbinden...</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="562" />
+        <source>Shutdown-Timer</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="600" />
+        <source>Vorgang angehalten.</source>
+        <translation>הפעולה הופסקה.</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="606" />
+        <source>Fehler aufgetreten.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="611" />
+        <source>Fertig.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="624" />
+        <source>Datei bereits vorhanden</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="625" />
+        <source>Die Zieldatei existiert bereits:
+
+%1
+(Größe: %2 Bytes | Geändert: %3)
+
+Wie möchtest du fortfahren?</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="629" />
+        <source>Überschreiben</source>
+        <translation>דרוס</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="630" />
+        <source>Alle überschreiben</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="631" />
+        <source>Umbenennen</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="632" />
+        <source>Alle umbenennen</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="633" />
+        <source>Abbrechen</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="718" />
+        <location filename="../MainWindow.cpp" line="724" />
+        <source>Kopieren</source>
+        <translation>העתק</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="718" />
+        <source>Bitte markiere mindestens ein Element zum Kopieren.</source>
+        <translation>אנא בחר לפחות פריט אחד להעתקה.</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="724" />
+        <location filename="../MainWindow.cpp" line="809" />
+        <location filename="../MainWindow.cpp" line="1109" />
+        <source>Quell- und Zielverzeichnis sind identisch.</source>
+        <translation>תיקיית המקור ותיקיית היעד זהות.</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="729" />
+        <location filename="../MainWindow.cpp" line="1115" />
+        <source>Kopieren bestätigen</source>
+        <translation>אישור העתקה</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="730" />
+        <source>%1 markierte(s) Element(e) nach
+'%2'
+kopieren?</source>
+        <translation>להעתיק %1 פריטים נבחרים אל
+'%2'?</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="744" />
+        <location filename="../MainWindow.cpp" line="1127" />
+        <source>Kopiervorgang läuft...</source>
+        <translation>מעתיק...</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="764" />
+        <location filename="../MainWindow.cpp" line="1152" />
+        <source>Fehler beim Verschieben</source>
+        <translation>שגיאה בהעברה</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="778" />
+        <source>Verschieben / Umbenennen</source>
+        <translation>העבר / שנה שם</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="779" />
+        <source>Bitte markiere mindestens ein Element.</source>
+        <translation>אנא בחר לפחות פריט אחד.</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="800" />
+        <location filename="../MainWindow.cpp" line="874" />
+        <location filename="../MainWindow.cpp" line="958" />
+        <source>Fehler</source>
+        <translation>שגיאה</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="800" />
+        <source>Umbenennen fehlgeschlagen.</source>
+        <translation>שינוי השם נכשל.</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="809" />
+        <source>Verschieben</source>
+        <translation>העבר</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="814" />
+        <location filename="../MainWindow.cpp" line="1115" />
+        <source>Verschieben bestätigen</source>
+        <translation>אישור העברה</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="815" />
+        <source>%1 markierte(s) Element(e) nach
+'%2'
+verschieben?</source>
+        <translation>להעביר %1 פריטים נבחרים אל
+'%2'?</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="826" />
+        <location filename="../MainWindow.cpp" line="1127" />
+        <source>Verschiebevorgang läuft...</source>
+        <translation>ההעברה מתבצעת...</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="840" />
+        <source>Verschiebe: %1</source>
+        <translation>מעביר: %1</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="1227" />
+        <source>%1 (%2 Dateien, %3 Unterordner)</source>
+        <translation>%1 (%2 קבצים, %3 תיקיות משנה)</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="551" />
+        <location filename="../MainWindow.cpp" line="860" />
+        <source>Neues Verzeichnis</source>
+        <translation>תיקייה חדשה</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="860" />
+        <source>Verzeichnisname:</source>
+        <translation>שם התיקייה:</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="874" />
+        <source>Verzeichnis konnte nicht erstellt werden.</source>
+        <translation>לא ניתן ליצור את התיקייה.</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="904" />
+        <source>Löschvorgang läuft...</source>
+        <translation>מוחק...</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="918" />
+        <source>Lösche: %1</source>
+        <translation>מוחק: %1</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="926" />
+        <source>Fehler beim Löschen</source>
+        <translation>שגיאה במחיקה</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="552" />
+        <location filename="../MainWindow.cpp" line="937" />
+        <source>Neue Datei</source>
+        <translation>קובץ חדש</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="887" />
+        <source>Löschen</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="887" />
+        <source>Bitte markiere mindestens ein Element zum Löschen.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="892" />
+        <source>Löschen bestätigen</source>
+        <translation>אישור מחיקה</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="893" />
+        <source>Sollen %1 markierte(s) Element(e) wirklich dauerhaft gelöscht werden?</source>
+        <translation>האם באמת ברצונך למחוק לצמיתות %1 פריטים נבחרים?</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="937" />
+        <source>Dateiname:</source>
+        <translation>שם קובץ:</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="946" />
+        <source>Hinweis</source>
+        <translation>הודעה</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="946" />
+        <source>Diese Datei existiert bereits.</source>
+        <translation>קובץ זה כבר קיים.</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="958" />
+        <source>Datei konnte nicht erstellt werden.</source>
+        <translation>לא ניתן ליצור את הקובץ.</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="971" />
+        <source>Packen</source>
+        <translation>דחוס</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="971" />
+        <source>Bitte markiere mindestens eine Datei oder einen Ordner.</source>
+        <translation>אנא בחר לפחות קובץ או תיקייה אחת.</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="980" />
+        <source>Archiv erstellen</source>
+        <translation>צור ארכיון</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="981" />
+        <source>Archivname im Zielverzeichnis (.zip oder .tar.gz):</source>
+        <translation>שם הארכיון (.zip או .tar.gz):</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="1003" />
+        <source>Erstelle Archiv...</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="1017" />
+        <source>Packe: %1</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="1025" />
+        <source>Fehler beim Packen</source>
+        <translation>שגיאה בדחיסה</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="1039" />
+        <source>Entpacken</source>
+        <translation>חלץ</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="1040" />
+        <source>Bitte wähle genau eine Archivdatei (.zip, .tar.gz, .tar, .7z) aus.</source>
+        <translation>אנא בחר קובץ ארכיון אחד בלבד (.zip, .tar.gz, .tar, .7z).</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="1049" />
+        <source>Archiv entpacken</source>
+        <translation>חלץ ארכיון</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="1050" />
+        <source>Archiv '%1' nach '%2' entpacken?</source>
+        <translation>לחלץ את הארכיון '%1' אל
+'%2'?</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="1066" />
+        <source>Entpacke Archiv...</source>
+        <translation>מחלץ ארכיון...</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="1080" />
+        <source>Entpacke: %1</source>
+        <translation>מחלץ: %1</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="1088" />
+        <source>Fehler beim Entpacken</source>
+        <translation>שגיאה בחילוץ</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="1097" />
+        <source>Abbruch angefordert...</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="1109" />
+        <source>Drag &amp; Drop</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="1113" />
+        <source>verschieben</source>
+        <translation>העבר</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="1113" />
+        <source>kopieren</source>
+        <translation>העתק</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="1141" />
+        <source>Verschiebe</source>
+        <translation>העבר</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="1141" />
+        <source>Kopiere</source>
+        <translation>העתק</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="1152" />
+        <source>Fehler beim Kopieren</source>
+        <translation>שגיאה בהעתקה</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="1165" />
+        <source>Pfad kopiert: %1</source>
+        <translation>הנתיב הועתק: %1</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="1189" />
+        <source>Symbolischer Link</source>
+        <translation>קישור סימבולי</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="1190" />
+        <source>Verzeichnis</source>
+        <translation>תיקייה</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="1190" />
+        <source>Datei</source>
+        <translation>קובץ</translation>
+    </message>
+    <message>
+        <source>%1 Bytes (%2 Dateien, %3 Unterordner)</source>
+        <translation type="vanished">%1 בתים (%2 קבצים, %3 תיקיות משנה)</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="1244" />
+        <source>Name: %1
+Typ: %2
+Pfad: %3
+Größe: %4
+Geändert: %5
+Besitzer: %6</source>
+        <translation>שם: %1
+סוג: %2
+נתיב: %3
+גודל: %4
+תאריך שינוי: %5
+בעלים: %6</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="1252" />
+        <source>Eigenschaften</source>
+        <translation>מאפיינים</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="1318" />
+        <source>Keine Unterschiede gefunden.</source>
+        <translation>לא נמצאו הבדלים.</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="1322" />
+        <source>Verzeichnisvergleich: %1 unterschiedliche Datei(en) markiert.</source>
+        <translation>השוואת תיקיות: סומנו %1 קבצים שונים.</translation>
+    </message>
+</context>
+<context>
+    <name>NetworkConnectDialog</name>
+    <message>
+        <location filename="../NetworkConnectDialog.cpp" line="18" />
+        <source>Connect Network Drive / SFTP</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../NetworkConnectDialog.cpp" line="36" />
+        <source>New Connection</source>
+        <translation>חיבור חדש</translation>
+    </message>
+    <message>
+        <location filename="../NetworkConnectDialog.cpp" line="41" />
+        <source>SFTP (SSH File Transfer)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../NetworkConnectDialog.cpp" line="42" />
+        <source>SMB / CIFS (Windows / NAS Share)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../NetworkConnectDialog.cpp" line="43" />
+        <source>FTP (File Transfer)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../NetworkConnectDialog.cpp" line="47" />
+        <source>e.g. 192.168.178.10 or nas.local</source>
+        <translation>לדוגמה 192.168.178.10 או nas.local</translation>
+    </message>
+    <message>
+        <location filename="../NetworkConnectDialog.cpp" line="57" />
+        <source>Optional (e.g. andy)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../NetworkConnectDialog.cpp" line="60" />
+        <source>For SMB share name (e.g. Data), for SFTP optional start path</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../NetworkConnectDialog.cpp" line="62" />
+        <source>Protocol:</source>
+        <translation>פרוטוקול:</translation>
+    </message>
+    <message>
+        <location filename="../NetworkConnectDialog.cpp" line="63" />
+        <source>Server / IP:</source>
+        <translation>שרת / IP:</translation>
+    </message>
+    <message>
+        <location filename="../NetworkConnectDialog.cpp" line="64" />
+        <source>Username:</source>
+        <translation>שם משתמש:</translation>
+    </message>
+    <message>
+        <location filename="../NetworkConnectDialog.cpp" line="65" />
+        <source>Share / Path:</source>
+        <translation>שיתוף / נתיב:</translation>
+    </message>
+    <message>
+        <location filename="../NetworkConnectDialog.cpp" line="68" />
+        <location filename="../NetworkConnectDialog.cpp" line="227" />
+        <source>Connect</source>
+        <translation>התחבר</translation>
+    </message>
+    <message>
+        <location filename="../NetworkConnectDialog.cpp" line="70" />
+        <source>Save Bookmark</source>
+        <translation>שמור סימנייה</translation>
+    </message>
+    <message>
+        <location filename="../NetworkConnectDialog.cpp" line="80" />
+        <source>Saved Connections</source>
+        <translation>חיבורים שמורים</translation>
+    </message>
+    <message>
+        <location filename="../NetworkConnectDialog.cpp" line="83" />
+        <source>Delete Bookmark</source>
+        <translation>מחק סימנייה</translation>
+    </message>
+    <message>
+        <location filename="../NetworkConnectDialog.cpp" line="87" />
+        <source>Active Network Drives (GVFS)</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../NetworkConnectDialog.cpp" line="90" />
+        <source>Disconnect</source>
+        <translation>התנתק</translation>
+    </message>
+    <message>
+        <location filename="../NetworkConnectDialog.cpp" line="100" />
+        <source>Close</source>
+        <translation>סגור</translation>
+    </message>
+    <message>
+        <location filename="../NetworkConnectDialog.cpp" line="209" />
+        <location filename="../NetworkConnectDialog.cpp" line="256" />
+        <source>Notice</source>
+        <translation>הודעה</translation>
+    </message>
+    <message>
+        <location filename="../NetworkConnectDialog.cpp" line="209" />
+        <source>Please enter a server address or IP.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../NetworkConnectDialog.cpp" line="219" />
+        <source>Connecting...</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../NetworkConnectDialog.cpp" line="241" />
+        <source>Connection failed</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../NetworkConnectDialog.cpp" line="242" />
+        <source>Could not connect to '%1':
+
+%2</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../NetworkConnectDialog.cpp" line="247" />
+        <source>Connected</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../NetworkConnectDialog.cpp" line="248" />
+        <source>The network share has been mounted. Double-click it in the list below to open.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../NetworkConnectDialog.cpp" line="256" />
+        <source>Please enter a server address first.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../NetworkConnectDialog.cpp" line="378" />
+        <source>bookmarks</source>
+        <translation>סימניות</translation>
+    </message>
+</context>
+<context>
+    <name>QObject</name>
+    <message>
+        <location filename="../FileWorker.cpp" line="160" />
+        <source>Symlink konnte nicht erstellt werden: %1</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../FileWorker.cpp" line="171" />
+        <source>Quelldatei konnte nicht geöffnet werden: %1</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../FileWorker.cpp" line="179" />
+        <source>Zieldatei konnte nicht erstellt werden: %1</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../FileWorker.cpp" line="207" />
+        <location filename="../FileWorker.cpp" line="274" />
+        <location filename="../FileWorker.cpp" line="303" />
+        <location filename="../FileWorker.cpp" line="355" />
+        <location filename="../FileWorker.cpp" line="405" />
+        <location filename="../FileWorker.cpp" line="444" />
+        <location filename="../FileWorker.cpp" line="493" />
+        <location filename="../FileWorker.cpp" line="636" />
+        <location filename="../FileWorker.cpp" line="849" />
+        <source>Vorgang abgebrochen.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../FileWorker.cpp" line="217" />
+        <source>Lesefehler bei Datei: %1</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../FileWorker.cpp" line="231" />
+        <source>Schreibfehler bei Datei: %1</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../FileWorker.cpp" line="281" />
+        <source>Quelle existiert nicht: %1</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../FileWorker.cpp" line="290" />
+        <location filename="../FileWorker.cpp" line="391" />
+        <location filename="../FileWorker.cpp" line="430" />
+        <source>Zielverzeichnis konnte nicht erstellt werden: %1</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../FileWorker.cpp" line="466" />
+        <source>Quellverzeichnis konnte nach Verschieben nicht entfernt werden: %1</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../FileWorker.cpp" line="474" />
+        <source>Quelldatei konnte nach Verschieben nicht entfernt werden: %1</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../FileWorker.cpp" line="515" />
+        <source>Verzeichnis konnte nicht gelöscht werden: %1</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../FileWorker.cpp" line="523" />
+        <source>Datei konnte nicht gelöscht werden: %1</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../FileWorker.cpp" line="562" />
+        <source>Keine Dateien zum Packen ausgewählt.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../FileWorker.cpp" line="620" />
+        <source>Pack-Programm konnte nicht gestartet werden.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../FileWorker.cpp" line="670" />
+        <source>Fehler beim Erstellen des Archivs.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../FileWorker.cpp" line="781" />
+        <source>Zielverzeichnis konnte nicht erstellt werden.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../FileWorker.cpp" line="838" />
+        <source>Entpack-Programm konnte nicht gestartet werden.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../FileWorker.cpp" line="885" />
+        <source>Fehler beim Entpacken des Archivs.</source>
+        <translation type="unfinished" />
+    </message>
+</context>
+<context>
+    <name>SearchDialog</name>
+    <message>
+        <location filename="../SearchDialog.cpp" line="19" />
+        <source>Search Files</source>
+        <translation>חיפוש קבצים</translation>
+    </message>
+    <message>
+        <location filename="../SearchDialog.cpp" line="45" />
+        <source>e.g. *.pdf or *report*</source>
+        <translation>לדוגמה *.pdf או *דוח*</translation>
+    </message>
+    <message>
+        <location filename="../SearchDialog.cpp" line="48" />
+        <source>Search inside text files...</source>
+        <translation>חפש בתוך קבצי טקסט...</translation>
+    </message>
+    <message>
+        <location filename="../SearchDialog.cpp" line="50" />
+        <source>Directory:</source>
+        <translation>תיקייה:</translation>
+    </message>
+    <message>
+        <location filename="../SearchDialog.cpp" line="51" />
+        <source>File mask:</source>
+        <translation>מסכת קבצים:</translation>
+    </message>
+    <message>
+        <location filename="../SearchDialog.cpp" line="52" />
+        <source>Containing text (optional):</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../SearchDialog.cpp" line="57" />
+        <source>Include subdirectories</source>
+        <translation>כלול תיקיות משנה</translation>
+    </message>
+    <message>
+        <location filename="../SearchDialog.cpp" line="59" />
+        <source>Case sensitive</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../SearchDialog.cpp" line="70" />
+        <source>Name</source>
+        <translation>שם</translation>
+    </message>
+    <message>
+        <location filename="../SearchDialog.cpp" line="70" />
+        <source>Path</source>
+        <translation>נתיב</translation>
+    </message>
+    <message>
+        <location filename="../SearchDialog.cpp" line="70" />
+        <source>Size</source>
+        <translation>גודל</translation>
+    </message>
+    <message>
+        <location filename="../SearchDialog.cpp" line="70" />
+        <source>Modified</source>
+        <translation>תאריך שינוי</translation>
+    </message>
+    <message>
+        <location filename="../SearchDialog.cpp" line="81" />
+        <source>Ready</source>
+        <translation>מוכן</translation>
+    </message>
+    <message>
+        <location filename="../SearchDialog.cpp" line="82" />
+        <source>Start Search</source>
+        <translation>התחל חיפוש</translation>
+    </message>
+    <message>
+        <location filename="../SearchDialog.cpp" line="84" />
+        <source>Stop</source>
+        <translation>עצור</translation>
+    </message>
+    <message>
+        <location filename="../SearchDialog.cpp" line="86" />
+        <source>Jump to File</source>
+        <translation>עבור לקובץ</translation>
+    </message>
+    <message>
+        <location filename="../SearchDialog.cpp" line="88" />
+        <source>Close</source>
+        <translation>סגור</translation>
+    </message>
+    <message>
+        <location filename="../SearchDialog.cpp" line="125" />
+        <source>Directory not found.</source>
+        <translation>התיקייה לא נמצאה.</translation>
+    </message>
+    <message>
+        <location filename="../SearchDialog.cpp" line="145" />
+        <source>Searching...</source>
+        <translation>מחפש...</translation>
+    </message>
+    <message>
+        <location filename="../SearchDialog.cpp" line="234" />
+        <source>Search aborted (%1 files found).</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../SearchDialog.cpp" line="238" />
+        <source>%1 file(s) found.</source>
+        <translation type="unfinished" />
+    </message>
+</context>
+<context>
+    <name>ShutdownTimerDialog</name>
+    <message>
+        <location filename="../ShutdownTimerDialog.cpp" line="15" />
+        <source>Shutdown Timer</source>
+        <translation>טיימר כיבוי</translation>
+    </message>
+    <message>
+        <location filename="../ShutdownTimerDialog.cpp" line="30" />
+        <source>Schedule</source>
+        <translation>תזמן</translation>
+    </message>
+    <message>
+        <location filename="../ShutdownTimerDialog.cpp" line="33" />
+        <source>Shutdown after countdown:</source>
+        <translation>כיבוי לאחר ספירה לאחור:</translation>
+    </message>
+    <message>
+        <location filename="../ShutdownTimerDialog.cpp" line="45" />
+        <source>Hours:</source>
+        <translation>שעות:</translation>
+    </message>
+    <message>
+        <location filename="../ShutdownTimerDialog.cpp" line="47" />
+        <source>Minutes:</source>
+        <translation>דקות:</translation>
+    </message>
+    <message>
+        <location filename="../ShutdownTimerDialog.cpp" line="51" />
+        <source>Shutdown at specific time:</source>
+        <translation>כיבוי בשעה מוגדרת:</translation>
+    </message>
+    <message>
+        <location filename="../ShutdownTimerDialog.cpp" line="68" />
+        <source>Power Off</source>
+        <translation>כיבוי</translation>
+    </message>
+    <message>
+        <location filename="../ShutdownTimerDialog.cpp" line="69" />
+        <source>Reboot</source>
+        <translation>הפעלה מחדש</translation>
+    </message>
+    <message>
+        <location filename="../ShutdownTimerDialog.cpp" line="70" />
+        <source>Suspend</source>
+        <translation>השהה</translation>
+    </message>
+    <message>
+        <location filename="../ShutdownTimerDialog.cpp" line="71" />
+        <source>Action:</source>
+        <translation>פעולה:</translation>
+    </message>
+    <message>
+        <location filename="../ShutdownTimerDialog.cpp" line="74" />
+        <source>Timer inactive</source>
+        <translation>הטיימר לא פעיל</translation>
+    </message>
+    <message>
+        <location filename="../ShutdownTimerDialog.cpp" line="79" />
+        <source>Start Timer</source>
+        <translation>הפעל טיימר</translation>
+    </message>
+    <message>
+        <location filename="../ShutdownTimerDialog.cpp" line="80" />
+        <source>Cancel Timer</source>
+        <translation>בטל טיימר</translation>
+    </message>
+    <message>
+        <location filename="../ShutdownTimerDialog.cpp" line="82" />
+        <source>Close</source>
+        <translation>סגור</translation>
+    </message>
+    <message>
+        <location filename="../ShutdownTimerDialog.cpp" line="115" />
+        <source>Notice</source>
+        <translation>הודעה</translation>
+    </message>
+    <message>
+        <location filename="../ShutdownTimerDialog.cpp" line="115" />
+        <source>Please choose a time in the future.</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../ShutdownTimerDialog.cpp" line="131" />
+        <source>Timer cancelled.</source>
+        <translation>הטיימר בוטל.</translation>
+    </message>
+    <message>
+        <location filename="../ShutdownTimerDialog.cpp" line="157" />
+        <source>Remaining time: %1</source>
+        <translation>זמן נותר: %1</translation>
+    </message>
+</context>
+<context>
+    <name>TerminalWidget</name>
+    <message>
+        <location filename="../TerminalWidget.cpp" line="53" />
+        <location filename="../TerminalWidget.cpp" line="154" />
+        <location filename="../TerminalWidget.cpp" line="224" />
+        <location filename="../TerminalWidget.cpp" line="260" />
+        <source>Enter command (e.g. ls -la, git status, df -h)...</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../TerminalWidget.cpp" line="56" />
+        <source>Run</source>
+        <translation>הפעל</translation>
+    </message>
+    <message>
+        <location filename="../TerminalWidget.cpp" line="57" />
+        <source>Ctrl+C</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../TerminalWidget.cpp" line="59" />
+        <source>Clear</source>
+        <translation>נקה</translation>
+    </message>
+    <message>
+        <location filename="../TerminalWidget.cpp" line="195" />
+        <source>cd: %1: No such file or directory</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../TerminalWidget.cpp" line="246" />
+        <source>Enter password...</source>
+        <translation type="unfinished" />
+    </message>
+</context>
+<context>
+    <name>VideoViewerDialog</name>
+    <message>
+        <source>Video Viewer</source>
+        <translation type="vanished">נגן וידאו</translation>
+    </message>
+    <message>
+        <source>No videos found in this directory.</source>
+        <translation type="vanished">לא נמצאו סרטונים בתיקייה זו.</translation>
+    </message>
+    <message>
+        <location filename="../VideoViewerDialog.cpp" line="27" />
+        <source>Media Player</source>
+        <translation>נגן מדיה</translation>
+    </message>
+    <message>
+        <location filename="../VideoViewerDialog.cpp" line="82" />
+        <source>Ready</source>
+        <translation>מוכן</translation>
+    </message>
+    <message>
+        <location filename="../VideoViewerDialog.cpp" line="88" />
+        <source>&lt;&lt; Previous</source>
+        <translation>&lt;&lt; הקודם</translation>
+    </message>
+    <message>
+        <location filename="../VideoViewerDialog.cpp" line="89" />
+        <location filename="../VideoViewerDialog.cpp" line="146" />
+        <source>Pause</source>
+        <translation>השהה</translation>
+    </message>
+    <message>
+        <location filename="../VideoViewerDialog.cpp" line="90" />
+        <source>Stop</source>
+        <translation>עצור</translation>
+    </message>
+    <message>
+        <location filename="../VideoViewerDialog.cpp" line="91" />
+        <source>Next &gt;&gt;</source>
+        <translation>הבא &gt;&gt;</translation>
+    </message>
+    <message>
+        <location filename="../VideoViewerDialog.cpp" line="92" />
+        <source>Rotate Left</source>
+        <translation>סובב שמאלה</translation>
+    </message>
+    <message>
+        <location filename="../VideoViewerDialog.cpp" line="93" />
+        <source>Rotate Right</source>
+        <translation>סובב ימינה</translation>
+    </message>
+    <message>
+        <location filename="../VideoViewerDialog.cpp" line="94" />
+        <source>Fullscreen (F11)</source>
+        <translation>מסך מלא (F11)</translation>
+    </message>
+    <message>
+        <location filename="../VideoViewerDialog.cpp" line="95" />
+        <source>Close</source>
+        <translation>סגור</translation>
+    </message>
+    <message>
+        <location filename="../VideoViewerDialog.cpp" line="118" />
+        <source>Vol:</source>
+        <translation>עוצמה:</translation>
+    </message>
+    <message>
+        <location filename="../VideoViewerDialog.cpp" line="146" />
+        <source>Play</source>
+        <translation>נגן</translation>
+    </message>
+    <message>
+        <location filename="../VideoViewerDialog.cpp" line="290" />
+        <source>No media files found.</source>
+        <translation>לא נמצאו קובצי מדיה.</translation>
+    </message>
+    <message>
+        <location filename="../VideoViewerDialog.cpp" line="327" />
+        <source>Media Player - %1 (%2 / %3)</source>
+        <translation>נגן מדיה - %1 (%2 / %3)</translation>
+    </message>
+    <message>
+        <source>Video Viewer - %1 (%2 / %3)</source>
+        <translation type="vanished">נגן וידאו - %1 (%2 / %3)</translation>
+    </message>
+    <message>
+        <location filename="../VideoViewerDialog.cpp" line="382" />
+        <source>Rotating video via FFmpeg, please wait...</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../VideoViewerDialog.cpp" line="397" />
+        <source>Error</source>
+        <translation>שגיאה</translation>
+    </message>
+    <message>
+        <location filename="../VideoViewerDialog.cpp" line="397" />
+        <source>Video rotation failed (check FFmpeg).</source>
+        <translation>סיבוב הווידאו נכשל (בדוק את FFmpeg).</translation>
+    </message>
+</context>
+</TS>
