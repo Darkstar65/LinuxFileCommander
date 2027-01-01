@@ -369,6 +369,7 @@ void MainWindow::setupShortcuts()
     new QShortcut(QKeySequence(Qt::Key_F11), this, SLOT(onF11Unpack()));
     new QShortcut(QKeySequence(Qt::ALT | Qt::Key_H), this, SLOT(onStopJob()));
     new QShortcut(QKeySequence(Qt::CTRL | Qt::Key_A), this, SLOT(onSelectAll()));
+    new QShortcut(QKeySequence(Qt::CTRL | Qt::Key_I), this, SLOT(onInvertSelection()));
 }
 void MainWindow::setupTrayIcon()
 {
