@@ -12,6 +12,7 @@
 #include <QMetaObject>
 #include <QVBoxLayout>
 #include <thread>
+#include <QPalette>
 
 DuplicateFinderDialog::DuplicateFinderDialog(const QString &startDir, QWidget *parent)
     : QDialog(parent), m_startDir(startDir), m_scanning(false), m_cancelRequested(false)
@@ -69,6 +70,37 @@ void DuplicateFinderDialog::setupUi()
     m_progressBar->setRange(0, 100);
     m_progressBar->setValue(0);
     mainLayout->addWidget(m_progressBar);
+
+    m_progressBar->setObjectName("duplicateProgressBar");
+
+    auto updateProgressStyle = [this](int val)
+    {
+        bool overText = (val >= 50);
+        QString textColor = overText ? "#ffffff" : "#000000";
+
+        m_progressBar->setStyleSheet(QString(
+                                         "QProgressBar#duplicateProgressBar {"
+                                         "  border: 1px solid #888888;"
+                                         "  border-radius: 3px;"
+                                         "  text-align: center;"
+                                         "  font-weight: bold;"
+                                         "  color: %1;"
+                                         "  background-color: #e6e6e6;"
+                                         "}"
+                                         "QProgressBar#duplicateProgressBar::chunk {"
+                                         "  background-color: #2b7de9;"
+                                         "  border-radius: 2px;"
+                                         "}")
+                                         .arg(textColor));
+
+        QPalette pal = m_progressBar->palette();
+        pal.setColor(QPalette::Text, overText ? Qt::white : Qt::black);
+        pal.setColor(QPalette::HighlightedText, Qt::white);
+        m_progressBar->setPalette(pal);
+    };
+
+    connect(m_progressBar, &QProgressBar::valueChanged, this, updateProgressStyle);
+    updateProgressStyle(0);
 
     QHBoxLayout *bottomLayout = new QHBoxLayout();
     m_statusLabel = new QLabel(tr("Ready"), this);
@@ -238,7 +270,8 @@ void DuplicateFinderDialog::onStartScan()
             m_scanning.store(false);
             m_scanBtn->setEnabled(true);
             m_stopBtn->setEnabled(false);
-            m_progressBar->setValue(100);
+            m_progressBar->setRange(0, 100);
+            m_progressBar->setValue(0);
 
             if (groupCount == 0)
             {
@@ -318,5 +351,7 @@ void DuplicateFinderDialog::onDeleteSelected()
             delete item;
         }
     }
+    m_progressBar->setRange(0, 100);
+    m_progressBar->setValue(0);
     m_statusLabel->setText(tr("%1 duplicate file(s) deleted.").arg(deletedCount));
 }
