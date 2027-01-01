@@ -619,42 +619,96 @@ void MainWindow::finishJobAndRefresh(bool success, bool cancelled, const QString
 OverwriteAction MainWindow::askOverwriteAction(const QString &targetFilePath)
 {
     QFileInfo info(targetFilePath);
-    QMessageBox msgBox(this);
-    msgBox.setIcon(QMessageBox::Question);
-    msgBox.setWindowTitle(tr("Datei bereits vorhanden"));
-    msgBox.setText(tr("Die Zieldatei existiert bereits:\n\n%1\n(Größe: %2 Bytes | Geändert: %3)\n\nWie möchtest du fortfahren?")
-                       .arg(info.fileName())
-                       .arg(info.size())
-                       .arg(info.lastModified().toString("dd.MM.yyyy HH:mm:ss")));
-    QPushButton *overwriteBtn = msgBox.addButton(tr("Überschreiben"), QMessageBox::AcceptRole);
-    QPushButton *overwriteAllBtn = msgBox.addButton(tr("Alle überschreiben"), QMessageBox::YesRole);
-    QPushButton *renameBtn = msgBox.addButton(tr("Umbenennen"), QMessageBox::ActionRole);
-    QPushButton *renameAllBtn = msgBox.addButton(tr("Alle umbenennen"), QMessageBox::ActionRole);
-    QPushButton *cancelBtn = msgBox.addButton(tr("Abbrechen"), QMessageBox::RejectRole);
-    msgBox.setDefaultButton(overwriteBtn);
-    overwriteBtn->setFocus();
-    msgBox.exec();
-    QAbstractButton *clicked = msgBox.clickedButton();
-    if (clicked == overwriteBtn)
-    {
-        return OverwriteAction::Overwrite;
-    }
-    if (clicked == overwriteAllBtn)
-    {
-        return OverwriteAction::OverwriteAll;
-    }
-    if (clicked == renameBtn)
-    {
-        return OverwriteAction::Rename;
-    }
-    if (clicked == renameAllBtn)
-    {
-        return OverwriteAction::RenameAll;
-    }
-    Q_UNUSED(cancelBtn);
-    m_cancelRequested.store(true);
-    return OverwriteAction::Cancel;
+
+    QDialog dlg(this);
+    dlg.setWindowTitle(tr("Datei existiert bereits"));
+    dlg.setModal(true);
+
+    QVBoxLayout *mainLayout = new QVBoxLayout(&dlg);
+    mainLayout->setSpacing(12);
+
+    QHBoxLayout *topLayout = new QHBoxLayout();
+    topLayout->setSpacing(12);
+
+    QLabel *iconLabel = new QLabel(&dlg);
+    QIcon qIcon = style()->standardIcon(QStyle::SP_MessageBoxQuestion);
+    iconLabel->setPixmap(qIcon.pixmap(36, 36));
+    iconLabel->setAlignment(Qt::AlignTop);
+
+    QLabel *textLabel = new QLabel(
+        tr("Die Zieldatei existiert bereits:\n%1\n\nGröße: %2 Bytes | Geändert: %3\n\nWie möchtest du fortfahren?")
+            .arg(info.fileName())
+            .arg(info.size())
+            .arg(info.lastModified().toString("dd.MM.yyyy HH:mm:ss")),
+        &dlg);
+    textLabel->setWordWrap(true);
+
+    topLayout->addWidget(iconLabel);
+    topLayout->addWidget(textLabel, 1);
+    mainLayout->addLayout(topLayout);
+
+    QGridLayout *btnGrid = new QGridLayout();
+    btnGrid->setHorizontalSpacing(8);
+    btnGrid->setVerticalSpacing(6);
+
+    QPushButton *btnOverwrite = new QPushButton(tr("Überschreiben"), &dlg);
+    QPushButton *btnOverwriteAll = new QPushButton(tr("Alle überschreiben"), &dlg);
+    QPushButton *btnSkip = new QPushButton(tr("Überspringen"), &dlg);
+    QPushButton *btnSkipAll = new QPushButton(tr("Alle überspringen"), &dlg);
+    QPushButton *btnRename = new QPushButton(tr("Umbenennen"), &dlg);
+    QPushButton *btnRenameAll = new QPushButton(tr("Alle umbenennen"), &dlg);
+    QPushButton *btnCancel = new QPushButton(tr("Abbrechen"), &dlg);
+
+    btnOverwrite->setDefault(true);
+
+    // Zeile 0: Einzelaktionen
+    btnGrid->addWidget(btnOverwrite, 0, 0);
+    btnGrid->addWidget(btnSkip, 0, 1);
+    btnGrid->addWidget(btnRename, 0, 2);
+
+    // Zeile 1: Alle-Aktionen + Abbrechen rechts daneben auf gleicher Höhe
+    btnGrid->addWidget(btnOverwriteAll, 1, 0);
+    btnGrid->addWidget(btnSkipAll, 1, 1);
+    btnGrid->addWidget(btnRenameAll, 1, 2);
+    btnGrid->addWidget(btnCancel, 1, 3);
+
+    mainLayout->addLayout(btnGrid);
+
+    OverwriteAction result = OverwriteAction::Cancel;
+
+    connect(btnOverwrite, &QPushButton::clicked, &dlg, [&]()
+            {
+        result = OverwriteAction::Overwrite;
+        dlg.accept(); });
+    connect(btnOverwriteAll, &QPushButton::clicked, &dlg, [&]()
+            {
+        result = OverwriteAction::OverwriteAll;
+        dlg.accept(); });
+    connect(btnSkip, &QPushButton::clicked, &dlg, [&]()
+            {
+        result = OverwriteAction::Skip;
+        dlg.accept(); });
+    connect(btnSkipAll, &QPushButton::clicked, &dlg, [&]()
+            {
+        result = OverwriteAction::SkipAll;
+        dlg.accept(); });
+    connect(btnRename, &QPushButton::clicked, &dlg, [&]()
+            {
+        result = OverwriteAction::Rename;
+        dlg.accept(); });
+    connect(btnRenameAll, &QPushButton::clicked, &dlg, [&]()
+            {
+        result = OverwriteAction::RenameAll;
+        dlg.accept(); });
+    connect(btnCancel, &QPushButton::clicked, &dlg, [&]()
+            {
+        result = OverwriteAction::Cancel;
+        dlg.reject(); });
+
+    dlg.exec();
+    return result;
 }
+
 void MainWindow::onF3View()
 {
     QString currentPath = activePane()->currentItemPath();
@@ -749,6 +803,19 @@ void MainWindow::onF5Copy()
         {
             return m_cancelRequested.load();
         };
+
+        callbacks.onAskOverwrite = [this](const QString &targetFilePath) -> OverwriteAction
+        {
+            OverwriteAction action = OverwriteAction::Cancel;
+            QMetaObject::invokeMethod(
+                this,
+                [this, targetFilePath, &action]()
+                {
+                    action = askOverwriteAction(targetFilePath);
+                },
+                Qt::BlockingQueuedConnection);
+            return action;
+        };
         callbacks.onProgress = [this](int percent, const QString &currentFile)
         {
             QMetaObject::invokeMethod(this, [this, percent, currentFile]()
@@ -757,7 +824,7 @@ void MainWindow::onF5Copy()
                                         m_jobStatusLabel->setText(tr(("Verschiebe: %1")).arg(currentFile)); }, Qt::QueuedConnection);
         };
 
-        FileJobResult result = FileWorker::moveItems(selected, targetDir, callbacks);
+        FileJobResult result = FileWorker::copyItems(selected, targetDir, callbacks);
 
         QMetaObject::invokeMethod(this, [this, result]()
         {
@@ -831,6 +898,18 @@ void MainWindow::onF6MoveRename()
         callbacks.isCancelled = [this]()
         {
             return m_cancelRequested.load();
+        };
+        callbacks.onAskOverwrite = [this](const QString &targetFilePath) -> OverwriteAction
+        {
+            OverwriteAction action = OverwriteAction::Cancel;
+            QMetaObject::invokeMethod(
+                this,
+                [this, targetFilePath, &action]()
+                {
+                    action = askOverwriteAction(targetFilePath);
+                },
+                Qt::BlockingQueuedConnection);
+            return action;
         };
         callbacks.onProgress = [this](int percent, const QString& currentFile)
         {
@@ -1072,6 +1151,18 @@ void MainWindow::onF11Unpack()
         {
             return m_cancelRequested.load();
         };
+        callbacks.onAskOverwrite = [this](const QString &targetFilePath) -> OverwriteAction
+        {
+            OverwriteAction action = OverwriteAction::Cancel;
+            QMetaObject::invokeMethod(
+                this,
+                [this, targetFilePath, &action]()
+                {
+                    action = askOverwriteAction(targetFilePath);
+                },
+                Qt::BlockingQueuedConnection);
+            return action;
+        };
         callbacks.onProgress = [this](int percent, const QString& currentFile)
         {
             QMetaObject::invokeMethod(this, [this, percent, currentFile]()
@@ -1132,6 +1223,18 @@ void MainWindow::onFilesDropped(const QStringList &sourcePaths, const QString &t
         callbacks.isCancelled = [this]()
         {
             return m_cancelRequested.load();
+        };
+        callbacks.onAskOverwrite = [this](const QString &targetFilePath) -> OverwriteAction
+        {
+            OverwriteAction action = OverwriteAction::Cancel;
+            QMetaObject::invokeMethod(
+                this,
+                [this, targetFilePath, &action]()
+                {
+                    action = askOverwriteAction(targetFilePath);
+                },
+                Qt::BlockingQueuedConnection);
+            return action;
         };
         callbacks.onProgress = [this, moveFiles](int percent, const QString& currentFile)
         {

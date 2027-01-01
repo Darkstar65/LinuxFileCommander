@@ -144,130 +144,130 @@
 <context>
     <name>DuplicateFinderDialog</name>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="19" />
-        <location filename="../DuplicateFinderDialog.cpp" line="246" />
+        <location filename="../DuplicateFinderDialog.cpp" line="20" />
+        <location filename="../DuplicateFinderDialog.cpp" line="279" />
         <source>Duplicate Finder</source>
         <translation>Buscador de duplicados</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="36" />
+        <location filename="../DuplicateFinderDialog.cpp" line="37" />
         <source>Directory:</source>
         <translation>Directorio:</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="42" />
+        <location filename="../DuplicateFinderDialog.cpp" line="43" />
         <source>Include subdirectories</source>
         <translation>Incluir subdirectorios</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="44" />
+        <location filename="../DuplicateFinderDialog.cpp" line="45" />
         <source>Ignore empty files (0 bytes)</source>
         <translation>Ignorar archivos vacíos (0 bytes)</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="47" />
+        <location filename="../DuplicateFinderDialog.cpp" line="48" />
         <source>Scan for Duplicates</source>
         <translation>Buscar duplicados</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="49" />
+        <location filename="../DuplicateFinderDialog.cpp" line="50" />
         <source>Stop</source>
         <translation>Detener</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="61" />
+        <location filename="../DuplicateFinderDialog.cpp" line="62" />
         <source>File Name</source>
         <translation>Nombre de archivo</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="61" />
+        <location filename="../DuplicateFinderDialog.cpp" line="62" />
         <source>Path</source>
         <translation>Ruta</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="61" />
+        <location filename="../DuplicateFinderDialog.cpp" line="62" />
         <source>Size</source>
         <translation>Tamaño</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="61" />
+        <location filename="../DuplicateFinderDialog.cpp" line="62" />
         <source>SHA-256 Hash</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="74" />
+        <location filename="../DuplicateFinderDialog.cpp" line="106" />
         <source>Ready</source>
         <translation>Listo</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="75" />
+        <location filename="../DuplicateFinderDialog.cpp" line="107" />
         <source>Select All Duplicates (Keep First)</source>
         <translation>Seleccionar duplicados (conservar primero)</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="77" />
+        <location filename="../DuplicateFinderDialog.cpp" line="109" />
         <source>Delete Selected</source>
         <translation>Eliminar seleccionados</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="79" />
+        <location filename="../DuplicateFinderDialog.cpp" line="111" />
         <source>Close</source>
         <translation>Cerrar</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="125" />
-        <location filename="../DuplicateFinderDialog.cpp" line="294" />
+        <location filename="../DuplicateFinderDialog.cpp" line="157" />
+        <location filename="../DuplicateFinderDialog.cpp" line="327" />
         <source>Notice</source>
         <translation>Aviso</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="125" />
+        <location filename="../DuplicateFinderDialog.cpp" line="157" />
         <source>Directory not found.</source>
         <translation>Directorio no encontrado.</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="140" />
+        <location filename="../DuplicateFinderDialog.cpp" line="172" />
         <source>Collecting files...</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="194" />
+        <location filename="../DuplicateFinderDialog.cpp" line="226" />
         <source>Hashing file %1 of %2...</source>
         <translation>Calculando hash %1 de %2...</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="217" />
+        <location filename="../DuplicateFinderDialog.cpp" line="249" />
         <source>Group %1 (%2 files)</source>
         <translation>Grupo %1 (%2 archivos)</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="245" />
-        <location filename="../DuplicateFinderDialog.cpp" line="246" />
+        <location filename="../DuplicateFinderDialog.cpp" line="278" />
+        <location filename="../DuplicateFinderDialog.cpp" line="279" />
         <source>No duplicate files found.</source>
         <translation>No se encontraron duplicados.</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="250" />
+        <location filename="../DuplicateFinderDialog.cpp" line="283" />
         <source>%1 duplicate group(s) found.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="294" />
+        <location filename="../DuplicateFinderDialog.cpp" line="327" />
         <source>Please select the duplicate files you want to delete.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="299" />
+        <location filename="../DuplicateFinderDialog.cpp" line="332" />
         <source>Confirm Deletion</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="300" />
+        <location filename="../DuplicateFinderDialog.cpp" line="333" />
         <source>Permanently delete %1 selected duplicate file(s)?</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="321" />
+        <location filename="../DuplicateFinderDialog.cpp" line="356" />
         <source>%1 duplicate file(s) deleted.</source>
         <translation type="unfinished" />
     </message>
@@ -817,7 +817,7 @@ Möchtest du die Änderung speichern?</source>
     </message>
     <message>
         <location filename="../MainWindow.cpp" line="279" />
-        <location filename="../MainWindow.cpp" line="1318" />
+        <location filename="../MainWindow.cpp" line="1421" />
         <source>Verzeichnisse vergleichen</source>
         <translation>Comparar directorios</translation>
     </message>
@@ -1011,71 +1011,60 @@ Restart Linux FileCommander now to apply the new language?</source>
         <translation>Listo.</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="624" />
         <source>Datei bereits vorhanden</source>
-        <translation>El archivo ya existe</translation>
+        <translation type="vanished">El archivo ya existe</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="625" />
-        <source>Die Zieldatei existiert bereits:
-
-%1
-(Größe: %2 Bytes | Geändert: %3)
-
-Wie möchtest du fortfahren?</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../MainWindow.cpp" line="629" />
+        <location filename="../MainWindow.cpp" line="654" />
         <source>Überschreiben</source>
         <translation>Sobrescribir</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="630" />
+        <location filename="../MainWindow.cpp" line="655" />
         <source>Alle überschreiben</source>
         <translation>Sobrescribir todo</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="631" />
+        <location filename="../MainWindow.cpp" line="658" />
         <source>Umbenennen</source>
         <translation>Renombrar</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="632" />
+        <location filename="../MainWindow.cpp" line="659" />
         <source>Alle umbenennen</source>
         <translation>Renombrar todo</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="633" />
+        <location filename="../MainWindow.cpp" line="660" />
         <source>Abbrechen</source>
         <translation>Cancelar</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="718" />
-        <location filename="../MainWindow.cpp" line="724" />
+        <location filename="../MainWindow.cpp" line="772" />
+        <location filename="../MainWindow.cpp" line="778" />
         <source>Kopieren</source>
         <translation>Copiar</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="718" />
+        <location filename="../MainWindow.cpp" line="772" />
         <source>Bitte markiere mindestens ein Element zum Kopieren.</source>
         <translation>Seleccione al menos un elemento para copiar.</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="724" />
-        <location filename="../MainWindow.cpp" line="809" />
-        <location filename="../MainWindow.cpp" line="1109" />
+        <location filename="../MainWindow.cpp" line="778" />
+        <location filename="../MainWindow.cpp" line="876" />
+        <location filename="../MainWindow.cpp" line="1200" />
         <source>Quell- und Zielverzeichnis sind identisch.</source>
         <translation>Los directorios de origen y destino son idénticos.</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="729" />
-        <location filename="../MainWindow.cpp" line="1115" />
+        <location filename="../MainWindow.cpp" line="783" />
+        <location filename="../MainWindow.cpp" line="1206" />
         <source>Kopieren bestätigen</source>
         <translation>Confirmar copia</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="730" />
+        <location filename="../MainWindow.cpp" line="784" />
         <source>%1 markierte(s) Element(e) nach
 '%2'
 kopieren?</source>
@@ -1083,45 +1072,45 @@ kopieren?</source>
 '%2'?</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="744" />
-        <location filename="../MainWindow.cpp" line="1127" />
+        <location filename="../MainWindow.cpp" line="798" />
+        <location filename="../MainWindow.cpp" line="1218" />
         <source>Kopiervorgang läuft...</source>
         <translation>Copiando...</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="764" />
-        <location filename="../MainWindow.cpp" line="1152" />
+        <location filename="../MainWindow.cpp" line="831" />
+        <location filename="../MainWindow.cpp" line="1255" />
         <source>Fehler beim Verschieben</source>
         <translation>Error al mover</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="778" />
+        <location filename="../MainWindow.cpp" line="845" />
         <source>Verschieben / Umbenennen</source>
         <translation>Mover / Renombrar</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="779" />
+        <location filename="../MainWindow.cpp" line="846" />
         <source>Bitte markiere mindestens ein Element.</source>
         <translation>Seleccione al menos un elemento.</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="800" />
+        <location filename="../MainWindow.cpp" line="867" />
         <source>Umbenennen fehlgeschlagen.</source>
         <translation>Error al renombrar.</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="809" />
+        <location filename="../MainWindow.cpp" line="876" />
         <source>Verschieben</source>
         <translation>Mover</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="814" />
-        <location filename="../MainWindow.cpp" line="1115" />
+        <location filename="../MainWindow.cpp" line="881" />
+        <location filename="../MainWindow.cpp" line="1206" />
         <source>Verschieben bestätigen</source>
         <translation>Confirmar movimiento</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="815" />
+        <location filename="../MainWindow.cpp" line="882" />
         <source>%1 markierte(s) Element(e) nach
 '%2'
 verschieben?</source>
@@ -1129,24 +1118,24 @@ verschieben?</source>
 '%2'?</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="826" />
-        <location filename="../MainWindow.cpp" line="1127" />
+        <location filename="../MainWindow.cpp" line="893" />
+        <location filename="../MainWindow.cpp" line="1218" />
         <source>Verschiebevorgang läuft...</source>
         <translation>Moviendo...</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="840" />
+        <location filename="../MainWindow.cpp" line="919" />
         <source>Verschiebe: %1</source>
         <translation>Moviendo: %1</translation>
     </message>
     <message>
         <location filename="../MainWindow.cpp" line="551" />
-        <location filename="../MainWindow.cpp" line="860" />
+        <location filename="../MainWindow.cpp" line="939" />
         <source>Neues Verzeichnis</source>
         <translation>Nuevo directorio</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="860" />
+        <location filename="../MainWindow.cpp" line="939" />
         <source>Verzeichnisname:</source>
         <translation>Nombre del directorio:</translation>
     </message>
@@ -1155,7 +1144,7 @@ verschieben?</source>
         <translation type="vanished">%1 bytes (%2 archivos, %3 subcarpetas)</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1244" />
+        <location filename="../MainWindow.cpp" line="1347" />
         <source>Name: %1
 Typ: %2
 Pfad: %3
@@ -1170,221 +1159,246 @@ Modificado: %5
 Propietario: %6</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="800" />
-        <location filename="../MainWindow.cpp" line="874" />
-        <location filename="../MainWindow.cpp" line="958" />
+        <location filename="../MainWindow.cpp" line="867" />
+        <location filename="../MainWindow.cpp" line="953" />
+        <location filename="../MainWindow.cpp" line="1037" />
         <source>Fehler</source>
         <translation>Error</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="874" />
+        <location filename="../MainWindow.cpp" line="953" />
         <source>Verzeichnis konnte nicht erstellt werden.</source>
         <translation>No se pudo crear el directorio.</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="904" />
+        <location filename="../MainWindow.cpp" line="983" />
         <source>Löschvorgang läuft...</source>
         <translation>Eliminando...</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="918" />
+        <location filename="../MainWindow.cpp" line="997" />
         <source>Lösche: %1</source>
         <translation>Eliminando: %1</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="926" />
+        <location filename="../MainWindow.cpp" line="1005" />
         <source>Fehler beim Löschen</source>
         <translation>Error al eliminar</translation>
     </message>
     <message>
         <location filename="../MainWindow.cpp" line="552" />
-        <location filename="../MainWindow.cpp" line="937" />
+        <location filename="../MainWindow.cpp" line="1016" />
         <source>Neue Datei</source>
         <translation>Nuevo archivo</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="887" />
+        <location filename="../MainWindow.cpp" line="624" />
+        <source>Datei existiert bereits</source>
+        <translation>El archivo ya existe</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="639" />
+        <source>Die Zieldatei existiert bereits:
+%1
+
+Größe: %2 Bytes | Geändert: %3
+
+Wie möchtest du fortfahren?</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="656" />
+        <source>Überspringen</source>
+        <translation>Omitir</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="657" />
+        <source>Alle überspringen</source>
+        <translation>Omitir todo</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="966" />
         <source>Löschen</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="887" />
+        <location filename="../MainWindow.cpp" line="966" />
         <source>Bitte markiere mindestens ein Element zum Löschen.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="892" />
+        <location filename="../MainWindow.cpp" line="971" />
         <source>Löschen bestätigen</source>
         <translation>Confirmar eliminación</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="893" />
+        <location filename="../MainWindow.cpp" line="972" />
         <source>Sollen %1 markierte(s) Element(e) wirklich dauerhaft gelöscht werden?</source>
         <translation>¿Realmente desea eliminar permanentemente %1 elemento(s) seleccionado(s)?</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="937" />
+        <location filename="../MainWindow.cpp" line="1016" />
         <source>Dateiname:</source>
         <translation>Nombre del archivo:</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="946" />
+        <location filename="../MainWindow.cpp" line="1025" />
         <source>Hinweis</source>
         <translation>Aviso</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="946" />
+        <location filename="../MainWindow.cpp" line="1025" />
         <source>Diese Datei existiert bereits.</source>
         <translation>Este archivo ya existe.</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="958" />
+        <location filename="../MainWindow.cpp" line="1037" />
         <source>Datei konnte nicht erstellt werden.</source>
         <translation>No se pudo crear el archivo.</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="971" />
+        <location filename="../MainWindow.cpp" line="1050" />
         <source>Packen</source>
         <translation>Comprimir</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="971" />
+        <location filename="../MainWindow.cpp" line="1050" />
         <source>Bitte markiere mindestens eine Datei oder einen Ordner.</source>
         <translation>Seleccione al menos un archivo o carpeta.</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="980" />
+        <location filename="../MainWindow.cpp" line="1059" />
         <source>Archiv erstellen</source>
         <translation>Crear archivo</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="981" />
+        <location filename="../MainWindow.cpp" line="1060" />
         <source>Archivname im Zielverzeichnis (.zip oder .tar.gz):</source>
         <translation>Nombre del archivo (.zip o .tar.gz):</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1003" />
+        <location filename="../MainWindow.cpp" line="1082" />
         <source>Erstelle Archiv...</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1017" />
+        <location filename="../MainWindow.cpp" line="1096" />
         <source>Packe: %1</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1025" />
+        <location filename="../MainWindow.cpp" line="1104" />
         <source>Fehler beim Packen</source>
         <translation>Error al comprimir</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1039" />
+        <location filename="../MainWindow.cpp" line="1118" />
         <source>Entpacken</source>
         <translation>Extraer</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1040" />
+        <location filename="../MainWindow.cpp" line="1119" />
         <source>Bitte wähle genau eine Archivdatei (.zip, .tar.gz, .tar, .7z) aus.</source>
         <translation>Seleccione exactamente un archivo comprimido (.zip, .tar.gz, .tar, .7z).</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1049" />
+        <location filename="../MainWindow.cpp" line="1128" />
         <source>Archiv entpacken</source>
         <translation>Extraer archivo</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1050" />
+        <location filename="../MainWindow.cpp" line="1129" />
         <source>Archiv '%1' nach '%2' entpacken?</source>
         <translation>¿Extraer el archivo '%1' en
 '%2'?</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1066" />
+        <location filename="../MainWindow.cpp" line="1145" />
         <source>Entpacke Archiv...</source>
         <translation>Extrayendo archivo...</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1080" />
+        <location filename="../MainWindow.cpp" line="1171" />
         <source>Entpacke: %1</source>
         <translation>Extrayendo: %1</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1088" />
+        <location filename="../MainWindow.cpp" line="1179" />
         <source>Fehler beim Entpacken</source>
         <translation>Error al extraer</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1097" />
+        <location filename="../MainWindow.cpp" line="1188" />
         <source>Abbruch angefordert...</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1109" />
+        <location filename="../MainWindow.cpp" line="1200" />
         <source>Drag &amp; Drop</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1113" />
+        <location filename="../MainWindow.cpp" line="1204" />
         <source>verschieben</source>
         <translation>mover</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1113" />
+        <location filename="../MainWindow.cpp" line="1204" />
         <source>kopieren</source>
         <translation>copiar</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1141" />
+        <location filename="../MainWindow.cpp" line="1244" />
         <source>Verschiebe</source>
         <translation>Mover</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1141" />
+        <location filename="../MainWindow.cpp" line="1244" />
         <source>Kopiere</source>
         <translation>Copiar</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1152" />
+        <location filename="../MainWindow.cpp" line="1255" />
         <source>Fehler beim Kopieren</source>
         <translation>Error al copiar</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1165" />
+        <location filename="../MainWindow.cpp" line="1268" />
         <source>Pfad kopiert: %1</source>
         <translation>Ruta copiada: %1</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1189" />
+        <location filename="../MainWindow.cpp" line="1292" />
         <source>Symbolischer Link</source>
         <translation>Enlace simbólico</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1190" />
+        <location filename="../MainWindow.cpp" line="1293" />
         <source>Verzeichnis</source>
         <translation>Directorio</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1190" />
+        <location filename="../MainWindow.cpp" line="1293" />
         <source>Datei</source>
         <translation>Archivo</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1227" />
+        <location filename="../MainWindow.cpp" line="1330" />
         <source>%1 (%2 Dateien, %3 Unterordner)</source>
         <translation>%1 (%2 archivos, %3 subcarpetas)</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1252" />
+        <location filename="../MainWindow.cpp" line="1355" />
         <source>Eigenschaften</source>
         <translation>Propiedades</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1318" />
+        <location filename="../MainWindow.cpp" line="1421" />
         <source>Keine Unterschiede gefunden.</source>
         <translation>No se encontraron diferencias.</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1322" />
+        <location filename="../MainWindow.cpp" line="1425" />
         <source>Verzeichnisvergleich: %1 unterschiedliche Datei(en) markiert.</source>
         <translation>Comparación: %1 archivo(s) diferente(s) seleccionado(s).</translation>
     </message>

@@ -144,130 +144,130 @@
 <context>
     <name>DuplicateFinderDialog</name>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="19" />
-        <location filename="../DuplicateFinderDialog.cpp" line="246" />
+        <location filename="../DuplicateFinderDialog.cpp" line="20" />
+        <location filename="../DuplicateFinderDialog.cpp" line="279" />
         <source>Duplicate Finder</source>
         <translation>重复文件查找器</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="36" />
+        <location filename="../DuplicateFinderDialog.cpp" line="37" />
         <source>Directory:</source>
         <translation>目录：</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="42" />
+        <location filename="../DuplicateFinderDialog.cpp" line="43" />
         <source>Include subdirectories</source>
         <translation>包含子目录</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="44" />
+        <location filename="../DuplicateFinderDialog.cpp" line="45" />
         <source>Ignore empty files (0 bytes)</source>
         <translation>忽略空文件（0 字节）</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="47" />
+        <location filename="../DuplicateFinderDialog.cpp" line="48" />
         <source>Scan for Duplicates</source>
         <translation>扫描重复文件</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="49" />
+        <location filename="../DuplicateFinderDialog.cpp" line="50" />
         <source>Stop</source>
         <translation>停止</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="61" />
+        <location filename="../DuplicateFinderDialog.cpp" line="62" />
         <source>File Name</source>
         <translation>文件名</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="61" />
+        <location filename="../DuplicateFinderDialog.cpp" line="62" />
         <source>Path</source>
         <translation>路径</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="61" />
+        <location filename="../DuplicateFinderDialog.cpp" line="62" />
         <source>Size</source>
         <translation>大小</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="61" />
+        <location filename="../DuplicateFinderDialog.cpp" line="62" />
         <source>SHA-256 Hash</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="74" />
+        <location filename="../DuplicateFinderDialog.cpp" line="106" />
         <source>Ready</source>
         <translation>就绪</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="75" />
+        <location filename="../DuplicateFinderDialog.cpp" line="107" />
         <source>Select All Duplicates (Keep First)</source>
         <translation>全选重复项（保留首个）</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="77" />
+        <location filename="../DuplicateFinderDialog.cpp" line="109" />
         <source>Delete Selected</source>
         <translation>删除所选</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="79" />
+        <location filename="../DuplicateFinderDialog.cpp" line="111" />
         <source>Close</source>
         <translation>关闭</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="125" />
-        <location filename="../DuplicateFinderDialog.cpp" line="294" />
+        <location filename="../DuplicateFinderDialog.cpp" line="157" />
+        <location filename="../DuplicateFinderDialog.cpp" line="327" />
         <source>Notice</source>
         <translation>提示</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="125" />
+        <location filename="../DuplicateFinderDialog.cpp" line="157" />
         <source>Directory not found.</source>
         <translation>未找到目录。</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="140" />
+        <location filename="../DuplicateFinderDialog.cpp" line="172" />
         <source>Collecting files...</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="194" />
+        <location filename="../DuplicateFinderDialog.cpp" line="226" />
         <source>Hashing file %1 of %2...</source>
         <translation>正在计算哈希 %1 / %2...</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="217" />
+        <location filename="../DuplicateFinderDialog.cpp" line="249" />
         <source>Group %1 (%2 files)</source>
         <translation>第 %1 组（%2 个文件）</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="245" />
-        <location filename="../DuplicateFinderDialog.cpp" line="246" />
+        <location filename="../DuplicateFinderDialog.cpp" line="278" />
+        <location filename="../DuplicateFinderDialog.cpp" line="279" />
         <source>No duplicate files found.</source>
         <translation>未找到重复文件。</translation>
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="250" />
+        <location filename="../DuplicateFinderDialog.cpp" line="283" />
         <source>%1 duplicate group(s) found.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="294" />
+        <location filename="../DuplicateFinderDialog.cpp" line="327" />
         <source>Please select the duplicate files you want to delete.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="299" />
+        <location filename="../DuplicateFinderDialog.cpp" line="332" />
         <source>Confirm Deletion</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="300" />
+        <location filename="../DuplicateFinderDialog.cpp" line="333" />
         <source>Permanently delete %1 selected duplicate file(s)?</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../DuplicateFinderDialog.cpp" line="321" />
+        <location filename="../DuplicateFinderDialog.cpp" line="356" />
         <source>%1 duplicate file(s) deleted.</source>
         <translation type="unfinished" />
     </message>
@@ -817,7 +817,7 @@ Möchtest du die Änderung speichern?</source>
     </message>
     <message>
         <location filename="../MainWindow.cpp" line="279" />
-        <location filename="../MainWindow.cpp" line="1318" />
+        <location filename="../MainWindow.cpp" line="1421" />
         <source>Verzeichnisse vergleichen</source>
         <translation>比较目录</translation>
     </message>
@@ -1011,71 +1011,60 @@ Restart Linux FileCommander now to apply the new language?</source>
         <translation>完成。</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="624" />
         <source>Datei bereits vorhanden</source>
-        <translation>文件已存在</translation>
+        <translation type="vanished">文件已存在</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="625" />
-        <source>Die Zieldatei existiert bereits:
-
-%1
-(Größe: %2 Bytes | Geändert: %3)
-
-Wie möchtest du fortfahren?</source>
-        <translation type="unfinished" />
-    </message>
-    <message>
-        <location filename="../MainWindow.cpp" line="629" />
+        <location filename="../MainWindow.cpp" line="654" />
         <source>Überschreiben</source>
         <translation>覆盖</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="630" />
+        <location filename="../MainWindow.cpp" line="655" />
         <source>Alle überschreiben</source>
         <translation>全部覆盖</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="631" />
+        <location filename="../MainWindow.cpp" line="658" />
         <source>Umbenennen</source>
         <translation>重命名</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="632" />
+        <location filename="../MainWindow.cpp" line="659" />
         <source>Alle umbenennen</source>
         <translation>全部重命名</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="633" />
+        <location filename="../MainWindow.cpp" line="660" />
         <source>Abbrechen</source>
         <translation>取消</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="718" />
-        <location filename="../MainWindow.cpp" line="724" />
+        <location filename="../MainWindow.cpp" line="772" />
+        <location filename="../MainWindow.cpp" line="778" />
         <source>Kopieren</source>
         <translation>复制</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="718" />
+        <location filename="../MainWindow.cpp" line="772" />
         <source>Bitte markiere mindestens ein Element zum Kopieren.</source>
         <translation>请至少选择一个要复制的项目。</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="724" />
-        <location filename="../MainWindow.cpp" line="809" />
-        <location filename="../MainWindow.cpp" line="1109" />
+        <location filename="../MainWindow.cpp" line="778" />
+        <location filename="../MainWindow.cpp" line="876" />
+        <location filename="../MainWindow.cpp" line="1200" />
         <source>Quell- und Zielverzeichnis sind identisch.</source>
         <translation>源目录与目标目录相同。</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="729" />
-        <location filename="../MainWindow.cpp" line="1115" />
+        <location filename="../MainWindow.cpp" line="783" />
+        <location filename="../MainWindow.cpp" line="1206" />
         <source>Kopieren bestätigen</source>
         <translation>确认复制</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="730" />
+        <location filename="../MainWindow.cpp" line="784" />
         <source>%1 markierte(s) Element(e) nach
 '%2'
 kopieren?</source>
@@ -1083,45 +1072,45 @@ kopieren?</source>
 '%2'？</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="744" />
-        <location filename="../MainWindow.cpp" line="1127" />
+        <location filename="../MainWindow.cpp" line="798" />
+        <location filename="../MainWindow.cpp" line="1218" />
         <source>Kopiervorgang läuft...</source>
         <translation>正在复制...</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="764" />
-        <location filename="../MainWindow.cpp" line="1152" />
+        <location filename="../MainWindow.cpp" line="831" />
+        <location filename="../MainWindow.cpp" line="1255" />
         <source>Fehler beim Verschieben</source>
         <translation>移动出错</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="778" />
+        <location filename="../MainWindow.cpp" line="845" />
         <source>Verschieben / Umbenennen</source>
         <translation>移动 / 重命名</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="779" />
+        <location filename="../MainWindow.cpp" line="846" />
         <source>Bitte markiere mindestens ein Element.</source>
         <translation>请至少选择一个项目。</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="800" />
+        <location filename="../MainWindow.cpp" line="867" />
         <source>Umbenennen fehlgeschlagen.</source>
         <translation>重命名失败。</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="809" />
+        <location filename="../MainWindow.cpp" line="876" />
         <source>Verschieben</source>
         <translation>移动</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="814" />
-        <location filename="../MainWindow.cpp" line="1115" />
+        <location filename="../MainWindow.cpp" line="881" />
+        <location filename="../MainWindow.cpp" line="1206" />
         <source>Verschieben bestätigen</source>
         <translation>确认移动</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="815" />
+        <location filename="../MainWindow.cpp" line="882" />
         <source>%1 markierte(s) Element(e) nach
 '%2'
 verschieben?</source>
@@ -1129,24 +1118,24 @@ verschieben?</source>
 '%2'？</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="826" />
-        <location filename="../MainWindow.cpp" line="1127" />
+        <location filename="../MainWindow.cpp" line="893" />
+        <location filename="../MainWindow.cpp" line="1218" />
         <source>Verschiebevorgang läuft...</source>
         <translation>正在移动...</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="840" />
+        <location filename="../MainWindow.cpp" line="919" />
         <source>Verschiebe: %1</source>
         <translation>正在移动：%1</translation>
     </message>
     <message>
         <location filename="../MainWindow.cpp" line="551" />
-        <location filename="../MainWindow.cpp" line="860" />
+        <location filename="../MainWindow.cpp" line="939" />
         <source>Neues Verzeichnis</source>
         <translation>新建目录</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="860" />
+        <location filename="../MainWindow.cpp" line="939" />
         <source>Verzeichnisname:</source>
         <translation>目录名称：</translation>
     </message>
@@ -1155,7 +1144,7 @@ verschieben?</source>
         <translation type="vanished">%1 字节（%2 个文件，%3 个子文件夹）</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1244" />
+        <location filename="../MainWindow.cpp" line="1347" />
         <source>Name: %1
 Typ: %2
 Pfad: %3
@@ -1170,221 +1159,246 @@ Besitzer: %6</source>
 所有者：%6</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="800" />
-        <location filename="../MainWindow.cpp" line="874" />
-        <location filename="../MainWindow.cpp" line="958" />
+        <location filename="../MainWindow.cpp" line="867" />
+        <location filename="../MainWindow.cpp" line="953" />
+        <location filename="../MainWindow.cpp" line="1037" />
         <source>Fehler</source>
         <translation>错误</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="874" />
+        <location filename="../MainWindow.cpp" line="953" />
         <source>Verzeichnis konnte nicht erstellt werden.</source>
         <translation>无法创建目录。</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="904" />
+        <location filename="../MainWindow.cpp" line="983" />
         <source>Löschvorgang läuft...</source>
         <translation>正在删除...</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="918" />
+        <location filename="../MainWindow.cpp" line="997" />
         <source>Lösche: %1</source>
         <translation>正在删除：%1</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="926" />
+        <location filename="../MainWindow.cpp" line="1005" />
         <source>Fehler beim Löschen</source>
         <translation>删除出错</translation>
     </message>
     <message>
         <location filename="../MainWindow.cpp" line="552" />
-        <location filename="../MainWindow.cpp" line="937" />
+        <location filename="../MainWindow.cpp" line="1016" />
         <source>Neue Datei</source>
         <translation>新建文件</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="887" />
+        <location filename="../MainWindow.cpp" line="624" />
+        <source>Datei existiert bereits</source>
+        <translation>文件已存在</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="639" />
+        <source>Die Zieldatei existiert bereits:
+%1
+
+Größe: %2 Bytes | Geändert: %3
+
+Wie möchtest du fortfahren?</source>
+        <translation type="unfinished" />
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="656" />
+        <source>Überspringen</source>
+        <translation>跳过</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="657" />
+        <source>Alle überspringen</source>
+        <translation>全部跳过</translation>
+    </message>
+    <message>
+        <location filename="../MainWindow.cpp" line="966" />
         <source>Löschen</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="887" />
+        <location filename="../MainWindow.cpp" line="966" />
         <source>Bitte markiere mindestens ein Element zum Löschen.</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="892" />
+        <location filename="../MainWindow.cpp" line="971" />
         <source>Löschen bestätigen</source>
         <translation>确认删除</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="893" />
+        <location filename="../MainWindow.cpp" line="972" />
         <source>Sollen %1 markierte(s) Element(e) wirklich dauerhaft gelöscht werden?</source>
         <translation>确定要永久删除 %1 个选定项目吗？</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="937" />
+        <location filename="../MainWindow.cpp" line="1016" />
         <source>Dateiname:</source>
         <translation>文件名：</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="946" />
+        <location filename="../MainWindow.cpp" line="1025" />
         <source>Hinweis</source>
         <translation>提示</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="946" />
+        <location filename="../MainWindow.cpp" line="1025" />
         <source>Diese Datei existiert bereits.</source>
         <translation>此文件已存在。</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="958" />
+        <location filename="../MainWindow.cpp" line="1037" />
         <source>Datei konnte nicht erstellt werden.</source>
         <translation>无法创建文件。</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="971" />
+        <location filename="../MainWindow.cpp" line="1050" />
         <source>Packen</source>
         <translation>打包</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="971" />
+        <location filename="../MainWindow.cpp" line="1050" />
         <source>Bitte markiere mindestens eine Datei oder einen Ordner.</source>
         <translation>请至少选择一个文件或文件夹。</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="980" />
+        <location filename="../MainWindow.cpp" line="1059" />
         <source>Archiv erstellen</source>
         <translation>创建压缩包</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="981" />
+        <location filename="../MainWindow.cpp" line="1060" />
         <source>Archivname im Zielverzeichnis (.zip oder .tar.gz):</source>
         <translation>压缩包名称（.zip 或 .tar.gz）：</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1003" />
+        <location filename="../MainWindow.cpp" line="1082" />
         <source>Erstelle Archiv...</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1017" />
+        <location filename="../MainWindow.cpp" line="1096" />
         <source>Packe: %1</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1025" />
+        <location filename="../MainWindow.cpp" line="1104" />
         <source>Fehler beim Packen</source>
         <translation>打包出错</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1039" />
+        <location filename="../MainWindow.cpp" line="1118" />
         <source>Entpacken</source>
         <translation>解压</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1040" />
+        <location filename="../MainWindow.cpp" line="1119" />
         <source>Bitte wähle genau eine Archivdatei (.zip, .tar.gz, .tar, .7z) aus.</source>
         <translation>请选择一个压缩包文件（.zip, .tar.gz, .tar, .7z）。</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1049" />
+        <location filename="../MainWindow.cpp" line="1128" />
         <source>Archiv entpacken</source>
         <translation>解压压缩包</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1050" />
+        <location filename="../MainWindow.cpp" line="1129" />
         <source>Archiv '%1' nach '%2' entpacken?</source>
         <translation>将压缩包 '%1' 解压到
 '%2'？</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1066" />
+        <location filename="../MainWindow.cpp" line="1145" />
         <source>Entpacke Archiv...</source>
         <translation>正在解压...</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1080" />
+        <location filename="../MainWindow.cpp" line="1171" />
         <source>Entpacke: %1</source>
         <translation>正在解压：%1</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1088" />
+        <location filename="../MainWindow.cpp" line="1179" />
         <source>Fehler beim Entpacken</source>
         <translation>解压出错</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1097" />
+        <location filename="../MainWindow.cpp" line="1188" />
         <source>Abbruch angefordert...</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1109" />
+        <location filename="../MainWindow.cpp" line="1200" />
         <source>Drag &amp; Drop</source>
         <translation type="unfinished" />
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1113" />
+        <location filename="../MainWindow.cpp" line="1204" />
         <source>verschieben</source>
         <translation>移动</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1113" />
+        <location filename="../MainWindow.cpp" line="1204" />
         <source>kopieren</source>
         <translation>复制</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1141" />
+        <location filename="../MainWindow.cpp" line="1244" />
         <source>Verschiebe</source>
         <translation>移动</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1141" />
+        <location filename="../MainWindow.cpp" line="1244" />
         <source>Kopiere</source>
         <translation>复制</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1152" />
+        <location filename="../MainWindow.cpp" line="1255" />
         <source>Fehler beim Kopieren</source>
         <translation>复制出错</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1165" />
+        <location filename="../MainWindow.cpp" line="1268" />
         <source>Pfad kopiert: %1</source>
         <translation>已复制路径：%1</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1189" />
+        <location filename="../MainWindow.cpp" line="1292" />
         <source>Symbolischer Link</source>
         <translation>符号链接</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1190" />
+        <location filename="../MainWindow.cpp" line="1293" />
         <source>Verzeichnis</source>
         <translation>目录</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1190" />
+        <location filename="../MainWindow.cpp" line="1293" />
         <source>Datei</source>
         <translation>文件</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1227" />
+        <location filename="../MainWindow.cpp" line="1330" />
         <source>%1 (%2 Dateien, %3 Unterordner)</source>
         <translation>%1（%2 个文件，%3 个子文件夹）</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1252" />
+        <location filename="../MainWindow.cpp" line="1355" />
         <source>Eigenschaften</source>
         <translation>属性</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1318" />
+        <location filename="../MainWindow.cpp" line="1421" />
         <source>Keine Unterschiede gefunden.</source>
         <translation>未发现差异。</translation>
     </message>
     <message>
-        <location filename="../MainWindow.cpp" line="1322" />
+        <location filename="../MainWindow.cpp" line="1425" />
         <source>Verzeichnisvergleich: %1 unterschiedliche Datei(en) markiert.</source>
         <translation>目录比较：已选中 %1 个不同文件。</translation>
     </message>
