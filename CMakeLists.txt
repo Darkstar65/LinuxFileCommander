@@ -9,14 +9,8 @@ set(CMAKE_AUTOMOC ON)
 set(CMAKE_AUTORCC ON)
 set(CMAKE_AUTOUIC ON)
 
-find_package(Qt6 REQUIRED COMPONENTS
-    Widgets
-    Multimedia
-    MultimediaWidgets
-    Network
-    Sql
-    LinguistTools
-)
+find_package(Qt6 REQUIRED COMPONENTS Core Gui Widgets Multimedia MultimediaWidgets Sql LinguistTools Svg)
+
 
 set(PROJECT_SOURCES
     main.cpp
@@ -72,11 +66,13 @@ qt6_add_resources(LinuxFileCommander "translations"
 )
 
 target_link_libraries(LinuxFileCommander PRIVATE
+    Qt6::Core
+    Qt6::Gui
     Qt6::Widgets
     Qt6::Multimedia
     Qt6::MultimediaWidgets
-    Qt6::Network
     Qt6::Sql
+    Qt6::Svg
 )
 
 # Installationsziele für das .deb-Paket
@@ -104,7 +100,7 @@ set(CPACK_PACKAGE_CONTACT "Andy <andy@localhost>")
 set(CPACK_DEBIAN_PACKAGE_SECTION "utils")
 set(CPACK_DEBIAN_PACKAGE_PRIORITY "optional")
 set(CPACK_DEBIAN_PACKAGE_SHLIBDEPS ON)
-set(CPACK_DEBIAN_PACKAGE_DEPENDS "libqt6sql6-sqlite, ffmpeg, zip, unzip")
+set(CPACK_DEBIAN_PACKAGE_DEPENDS "libqt6sql6-sqlite, ffmpeg, zip, unzip,libqt6svg6")
 
 include(CPack)
 

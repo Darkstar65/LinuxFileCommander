@@ -1,9 +1,10 @@
 [Desktop Entry]
-Version=1.0
 Type=Application
 Name=Linux FileCommander
-Comment=Zwei-Fenster-Dateimanager mit Foto- & Videobetrachter, Duplikat-Finder und Grafikkonvertierung
-Exec=LinuxFileCommander
+Comment=Modern dual-pane file manager for Linux
+Exec=/usr/bin/LinuxFileCommander
 Icon=linux-filecommander
 Terminal=false
-Categories=Utility;FileManager;System;
+Categories=System;FileManager;Utility;
+StartupNotify=true
+StartupWMClass=LinuxFileCommander

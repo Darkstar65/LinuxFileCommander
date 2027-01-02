@@ -7,6 +7,7 @@
 #include <QDialog>
 #include <QKeyEvent>
 #include <QLibraryInfo>
+#include <QFile>
 #include <QLocale>
 
 #include "MainWindow.h"
@@ -37,7 +38,20 @@ protected:
 int main(int argc, char *argv[])
 {
     QApplication app(argc, argv);
-    app.setWindowIcon(QIcon(":/appicon.svg"));
+    QIcon appIcon;
+    QIcon rawSvg(":/appicon.svg");
+    for (int sz : {16, 24, 32, 48, 64, 128})
+    {
+        QPixmap pm = rawSvg.pixmap(sz, sz);
+        if (!pm.isNull())
+        {
+            appIcon.addPixmap(pm);
+        }
+    }
+
+    app.setApplicationName("LinuxFileCommander");
+    app.setDesktopFileName("linux-filecommander");
+    app.setWindowIcon(appIcon);
 
     QSettings settings("LinuxFileCommander", "MainWindow");
     QString lang = settings.value("language", "auto").toString();

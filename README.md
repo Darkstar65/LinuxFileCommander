@@ -25,7 +25,7 @@ sudo apt install ./linux-filecommander-*.deb
 ### Dependencies (Ubuntu / Linux Mint)
 ```bash
 sudo apt update
-sudo apt install build-essential cmake ninja-build qt6-base-dev qt6-multimedia-dev qt6-tools-dev libsqlite3-dev ffmpeg
+sudo apt install build-essential cmake ninja-build qt6-base-dev qt6-multimedia-dev qt6-tools-dev libsqlite3-dev ffmpeg libqt6svg6-dev
 ```
 
 ### Compile & Run

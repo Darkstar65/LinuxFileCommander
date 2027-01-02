@@ -40,7 +40,7 @@ MainWindow::MainWindow(QWidget *parent)
 {
     setWindowTitle("Linux FileCommander");
     resize(1280, 800);
-
+    setWindowIcon(qApp->windowIcon());
     setupUi();
     setupMenus();
     setupShortcuts();
