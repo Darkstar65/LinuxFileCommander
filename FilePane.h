@@ -13,6 +13,7 @@
 #include <QTreeWidget>
 #include <QTreeWidgetItem>
 #include <QWidget>
+#include <QProgressBar>
 
 class FileTreeItem : public QTreeWidgetItem
 {
@@ -73,6 +74,8 @@ private:
     void populateDrives();
     QString formatSize(qint64 bytes) const;
     QString formatPermissions(QFileDevice::Permissions perms) const;
+
+    QProgressBar *m_diskSpaceBar;
 
     bool m_isLeftPane;
     bool m_isActive;

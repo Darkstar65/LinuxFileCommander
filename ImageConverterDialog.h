@@ -3,6 +3,7 @@
 #include <QDialog>
 #include <QString>
 #include <QStringList>
+#include <QProgressBar>
 
 class QCheckBox;
 class QComboBox;
@@ -40,6 +41,7 @@ private:
     bool m_isRunning;
     bool m_cancelRequested;
 
+    QProgressBar *m_progressBar;
     QLineEdit *m_sourceDirEdit;
     QPushButton *m_browseSourceBtn;
     QPushButton *m_rescanBtn;

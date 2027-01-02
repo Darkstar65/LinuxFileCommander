@@ -316,45 +316,50 @@
         <translation>就绪</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="242"/>
+        <location filename="../FilePane.cpp" line="252"/>
         <source>Home (~)</source>
         <translation>主目录 (~)</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="243"/>
+        <location filename="../FilePane.cpp" line="253"/>
         <source>Filesystem (/)</source>
         <translation>文件系统 (/)</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="272"/>
+        <location filename="../FilePane.cpp" line="282"/>
         <source>Network: %1</source>
         <translation>网络：%1</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="429"/>
-        <location filename="../FilePane.cpp" line="446"/>
+        <location filename="../FilePane.cpp" line="439"/>
+        <location filename="../FilePane.cpp" line="456"/>
         <source>Rename Error</source>
         <translation>重命名错误</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="430"/>
+        <location filename="../FilePane.cpp" line="440"/>
         <source>An item named &apos;%1&apos; already exists.</source>
         <translation>已存在名为 &apos;%1&apos; 的项目。</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="447"/>
+        <location filename="../FilePane.cpp" line="457"/>
         <source>Could not rename &apos;%1&apos; to &apos;%2&apos;.</source>
         <translation>无法将 &apos;%1&apos; 重命名为 &apos;%2&apos;。</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="760"/>
+        <location filename="../FilePane.cpp" line="770"/>
         <source>%1 of %2 items selected (%3)</source>
         <translation>已选择 %1 / %2 项 (%3)</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="770"/>
+        <location filename="../FilePane.cpp" line="780"/>
         <source>Free: %1 of %2 (%3% used)</source>
         <translation>可用：%1 / 共 %2（已用 %3%）</translation>
+    </message>
+    <message>
+        <location filename="../FilePane.cpp" line="787"/>
+        <source>%1% (%2 free)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -379,17 +384,17 @@
         <translation>目标目录：</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="135"/>
+        <location filename="../ImageConverterDialog.cpp" line="176"/>
         <source>Dateioptionen</source>
         <translation>文件选项</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="138"/>
+        <location filename="../ImageConverterDialog.cpp" line="179"/>
         <source>Dateien umbenennen</source>
         <translation>重命名文件</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="137"/>
+        <location filename="../ImageConverterDialog.cpp" line="178"/>
         <source>Dateien ueberschreiben</source>
         <translation>覆盖文件</translation>
     </message>
@@ -402,14 +407,14 @@
         <translation type="vanished">包含源目录</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="111"/>
-        <location filename="../ImageConverterDialog.cpp" line="192"/>
-        <location filename="../ImageConverterDialog.cpp" line="296"/>
+        <location filename="../ImageConverterDialog.cpp" line="116"/>
+        <location filename="../ImageConverterDialog.cpp" line="233"/>
+        <location filename="../ImageConverterDialog.cpp" line="337"/>
         <source>Keine Vorschau</source>
         <translation>无预览</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="128"/>
+        <location filename="../ImageConverterDialog.cpp" line="169"/>
         <source>Zielformat:</source>
         <translation>目标格式：</translation>
     </message>
@@ -419,23 +424,23 @@
         <translation>重新加载</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="153"/>
+        <location filename="../ImageConverterDialog.cpp" line="194"/>
         <source>Bereit</source>
         <translation>就绪</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="154"/>
-        <location filename="../ImageConverterDialog.cpp" line="450"/>
+        <location filename="../ImageConverterDialog.cpp" line="195"/>
+        <location filename="../ImageConverterDialog.cpp" line="496"/>
         <source>Konvertieren starten</source>
         <translation>开始转换</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="356"/>
+        <location filename="../ImageConverterDialog.cpp" line="397"/>
         <source>Zielverzeichnis konnte nicht erstellt werden.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="369"/>
+        <location filename="../ImageConverterDialog.cpp" line="410"/>
         <source>Anhalten</source>
         <translation type="unfinished"></translation>
     </message>
@@ -444,17 +449,17 @@
         <translation type="obsolete">退出</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="229"/>
+        <location filename="../ImageConverterDialog.cpp" line="270"/>
         <source>Quellverzeichnis wählen</source>
         <translation>选择源目录</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="243"/>
+        <location filename="../ImageConverterDialog.cpp" line="284"/>
         <source>Zielverzeichnis waehlen</source>
         <translation>选择目标目录</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="219"/>
+        <location filename="../ImageConverterDialog.cpp" line="260"/>
         <source>%1 Dateien gefunden</source>
         <translation type="unfinished"></translation>
     </message>
@@ -465,84 +470,83 @@
         <translation>浏览...</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="83"/>
+        <location filename="../ImageConverterDialog.cpp" line="85"/>
         <source>File mask:</source>
         <translation type="unfinished">文件掩码：</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="88"/>
+        <location filename="../ImageConverterDialog.cpp" line="90"/>
         <source>Select All</source>
         <translation>全选</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="89"/>
+        <location filename="../ImageConverterDialog.cpp" line="91"/>
         <source>Select None</source>
         <translation>取消全选</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="90"/>
-        <location filename="../ImageConverterDialog.cpp" line="109"/>
+        <location filename="../ImageConverterDialog.cpp" line="113"/>
         <source>Vorschau</source>
         <translation>预览</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="155"/>
+        <location filename="../ImageConverterDialog.cpp" line="196"/>
         <source>Close</source>
         <translation>关闭</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="199"/>
+        <location filename="../ImageConverterDialog.cpp" line="240"/>
         <source>Directory not found.</source>
         <translation type="unfinished">未找到目录。</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="271"/>
+        <location filename="../ImageConverterDialog.cpp" line="312"/>
         <source>Vorschau deaktiviert</source>
         <translation>预览已禁用</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="308"/>
+        <location filename="../ImageConverterDialog.cpp" line="349"/>
         <source>Bild nicht lesbar</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="336"/>
-        <location filename="../ImageConverterDialog.cpp" line="350"/>
+        <location filename="../ImageConverterDialog.cpp" line="377"/>
+        <location filename="../ImageConverterDialog.cpp" line="391"/>
         <source>Hinweis</source>
         <translation>提示</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="350"/>
+        <location filename="../ImageConverterDialog.cpp" line="391"/>
         <source>Bitte waehle mindestens eine Datei zur Konvertierung aus.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="356"/>
+        <location filename="../ImageConverterDialog.cpp" line="397"/>
         <source>Fehler</source>
         <translation>错误</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="336"/>
+        <location filename="../ImageConverterDialog.cpp" line="377"/>
         <source>Bitte gib ein Zielverzeichnis an.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="384"/>
+        <location filename="../ImageConverterDialog.cpp" line="428"/>
         <source>Konvertiere (%1/%2): %3</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="457"/>
+        <location filename="../ImageConverterDialog.cpp" line="504"/>
         <source>Abgebrochen (%1 konvertiert)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="461"/>
+        <location filename="../ImageConverterDialog.cpp" line="508"/>
         <source>Fertig: %1 konvertiert, %2 Fehler</source>
         <translation>完成：已转换 %1 个，%2 个错误</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="330"/>
+        <location filename="../ImageConverterDialog.cpp" line="371"/>
         <source>Wird angehalten...</source>
         <translation>正在停止...</translation>
     </message>

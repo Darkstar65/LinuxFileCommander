@@ -210,6 +210,16 @@ void FilePane::setupUi()
     bottomLayout->addWidget(m_statusLabel, 1);
     bottomLayout->addWidget(m_diskSpaceLabel);
 
+    m_diskSpaceBar = new QProgressBar(this);
+    m_diskSpaceBar->setRange(0, 100);
+    m_diskSpaceBar->setValue(0);
+    m_diskSpaceBar->setFixedWidth(110);
+    m_diskSpaceBar->setFixedHeight(18);
+    m_diskSpaceBar->setTextVisible(false);
+    m_diskSpaceBar->setObjectName("paneDiskSpaceBar");
+
+    bottomLayout->addWidget(m_diskSpaceBar);
+
     mainLayout->addLayout(bottomLayout);
 
     connect(m_fileTree, &QTreeWidget::itemDoubleClicked, this, &FilePane::onItemDoubleClicked);
@@ -771,10 +781,52 @@ void FilePane::updateStatusLabel()
                                       .arg(formatSize(freeBytes))
                                       .arg(formatSize(totalBytes))
                                       .arg(usedPercent));
+
+        m_diskSpaceBar->setVisible(true);
+        m_diskSpaceBar->setValue(usedPercent);
+        m_diskSpaceBar->setFormat(tr("%1% (%2 free)").arg(usedPercent).arg(formatSize(freeBytes)));
+
+        // Ab 85 % Warnfarbe (Orange/Rot), sonst klassisches Blau; ab 48 % weiße Schrift
+        QString chunkColor;
+        if (usedPercent >= 90)
+        {
+            chunkColor = "#d93025"; // Rot ab 90 %
+        }
+        else if (usedPercent >= 75)
+        {
+            chunkColor = "#e37400"; // Orange ab 75 %
+        }
+        else
+        {
+            chunkColor = "#28a745"; // Grün über 50 %
+        }
+        // else
+        // {
+        //     chunkColor = "#2b7de9"; // Blau bis 50 %
+        // }
+
+        QString textColor = (usedPercent >= 48) ? "#ffffff" : "#000000";
+
+        m_diskSpaceBar->setStyleSheet(QString(
+                                          "QProgressBar#paneDiskSpaceBar {"
+                                          "  border: 1px solid #888888;"
+                                          "  border-radius: 3px;"
+                                          "  text-align: center;"
+                                          "  font-size: 8.5pt;"
+                                          "  font-weight: bold;"
+                                          "  color: %1;"
+                                          "  background-color: #e6e6e6;"
+                                          "}"
+                                          "QProgressBar#paneDiskSpaceBar::chunk {"
+                                          "  background-color: %2;"
+                                          "  border-radius: 2px;"
+                                          "}")
+                                          .arg(textColor, chunkColor));
     }
     else
     {
         m_diskSpaceLabel->clear();
+        m_diskSpaceBar->setVisible(false);
     }
 }
 QString FilePane::formatSize(qint64 bytes) const

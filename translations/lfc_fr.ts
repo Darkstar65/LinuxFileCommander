@@ -316,45 +316,50 @@
         <translation>Prêt</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="242"/>
+        <location filename="../FilePane.cpp" line="252"/>
         <source>Home (~)</source>
         <translation>Dossier personnel (~)</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="243"/>
+        <location filename="../FilePane.cpp" line="253"/>
         <source>Filesystem (/)</source>
         <translation>Système de fichiers (/)</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="272"/>
+        <location filename="../FilePane.cpp" line="282"/>
         <source>Network: %1</source>
         <translation>Réseau : %1</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="429"/>
-        <location filename="../FilePane.cpp" line="446"/>
+        <location filename="../FilePane.cpp" line="439"/>
+        <location filename="../FilePane.cpp" line="456"/>
         <source>Rename Error</source>
         <translation>Erreur de renommage</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="430"/>
+        <location filename="../FilePane.cpp" line="440"/>
         <source>An item named &apos;%1&apos; already exists.</source>
         <translation>Un élément nommé &apos;%1&apos; existe déjà.</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="447"/>
+        <location filename="../FilePane.cpp" line="457"/>
         <source>Could not rename &apos;%1&apos; to &apos;%2&apos;.</source>
         <translation>Impossible de renommer &apos;%1&apos; en &apos;%2&apos;.</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="760"/>
+        <location filename="../FilePane.cpp" line="770"/>
         <source>%1 of %2 items selected (%3)</source>
         <translation>%1 sur %2 éléments sélectionnés (%3)</translation>
     </message>
     <message>
-        <location filename="../FilePane.cpp" line="770"/>
+        <location filename="../FilePane.cpp" line="780"/>
         <source>Free: %1 of %2 (%3% used)</source>
         <translation>Libre : %1 sur %2 (%3 % utilisés)</translation>
+    </message>
+    <message>
+        <location filename="../FilePane.cpp" line="787"/>
+        <source>%1% (%2 free)</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -379,17 +384,17 @@
         <translation>Répertoire cible :</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="135"/>
+        <location filename="../ImageConverterDialog.cpp" line="176"/>
         <source>Dateioptionen</source>
         <translation>Options de fichier</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="138"/>
+        <location filename="../ImageConverterDialog.cpp" line="179"/>
         <source>Dateien umbenennen</source>
         <translation>Renommer les fichiers</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="137"/>
+        <location filename="../ImageConverterDialog.cpp" line="178"/>
         <source>Dateien ueberschreiben</source>
         <translation>Écraser les fichiers</translation>
     </message>
@@ -402,14 +407,14 @@
         <translation type="vanished">Inclure le répertoire source</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="111"/>
-        <location filename="../ImageConverterDialog.cpp" line="192"/>
-        <location filename="../ImageConverterDialog.cpp" line="296"/>
+        <location filename="../ImageConverterDialog.cpp" line="116"/>
+        <location filename="../ImageConverterDialog.cpp" line="233"/>
+        <location filename="../ImageConverterDialog.cpp" line="337"/>
         <source>Keine Vorschau</source>
         <translation>Aucun aperçu</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="128"/>
+        <location filename="../ImageConverterDialog.cpp" line="169"/>
         <source>Zielformat:</source>
         <translation>Format cible :</translation>
     </message>
@@ -419,23 +424,23 @@
         <translation>Actualiser</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="153"/>
+        <location filename="../ImageConverterDialog.cpp" line="194"/>
         <source>Bereit</source>
         <translation>Prêt</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="154"/>
-        <location filename="../ImageConverterDialog.cpp" line="450"/>
+        <location filename="../ImageConverterDialog.cpp" line="195"/>
+        <location filename="../ImageConverterDialog.cpp" line="496"/>
         <source>Konvertieren starten</source>
         <translation>Démarrer la conversion</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="356"/>
+        <location filename="../ImageConverterDialog.cpp" line="397"/>
         <source>Zielverzeichnis konnte nicht erstellt werden.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="369"/>
+        <location filename="../ImageConverterDialog.cpp" line="410"/>
         <source>Anhalten</source>
         <translation type="unfinished"></translation>
     </message>
@@ -444,17 +449,17 @@
         <translation type="obsolete">Quitter</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="229"/>
+        <location filename="../ImageConverterDialog.cpp" line="270"/>
         <source>Quellverzeichnis wählen</source>
         <translation>Sélectionner le répertoire source</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="243"/>
+        <location filename="../ImageConverterDialog.cpp" line="284"/>
         <source>Zielverzeichnis waehlen</source>
         <translation>Sélectionner le répertoire cible</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="219"/>
+        <location filename="../ImageConverterDialog.cpp" line="260"/>
         <source>%1 Dateien gefunden</source>
         <translation type="unfinished"></translation>
     </message>
@@ -465,84 +470,83 @@
         <translation>Parcourir...</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="83"/>
+        <location filename="../ImageConverterDialog.cpp" line="85"/>
         <source>File mask:</source>
         <translation type="unfinished">Masque de fichier :</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="88"/>
+        <location filename="../ImageConverterDialog.cpp" line="90"/>
         <source>Select All</source>
         <translation>Tout sélectionner</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="89"/>
+        <location filename="../ImageConverterDialog.cpp" line="91"/>
         <source>Select None</source>
         <translation>Tout désélectionner</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="90"/>
-        <location filename="../ImageConverterDialog.cpp" line="109"/>
+        <location filename="../ImageConverterDialog.cpp" line="113"/>
         <source>Vorschau</source>
         <translation>Aperçu</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="155"/>
+        <location filename="../ImageConverterDialog.cpp" line="196"/>
         <source>Close</source>
         <translation>Fermer</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="199"/>
+        <location filename="../ImageConverterDialog.cpp" line="240"/>
         <source>Directory not found.</source>
         <translation type="unfinished">Répertoire introuvable.</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="271"/>
+        <location filename="../ImageConverterDialog.cpp" line="312"/>
         <source>Vorschau deaktiviert</source>
         <translation>Aperçu désactivé</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="308"/>
+        <location filename="../ImageConverterDialog.cpp" line="349"/>
         <source>Bild nicht lesbar</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="336"/>
-        <location filename="../ImageConverterDialog.cpp" line="350"/>
+        <location filename="../ImageConverterDialog.cpp" line="377"/>
+        <location filename="../ImageConverterDialog.cpp" line="391"/>
         <source>Hinweis</source>
         <translation>Remarque</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="350"/>
+        <location filename="../ImageConverterDialog.cpp" line="391"/>
         <source>Bitte waehle mindestens eine Datei zur Konvertierung aus.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="356"/>
+        <location filename="../ImageConverterDialog.cpp" line="397"/>
         <source>Fehler</source>
         <translation>Erreur</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="336"/>
+        <location filename="../ImageConverterDialog.cpp" line="377"/>
         <source>Bitte gib ein Zielverzeichnis an.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="384"/>
+        <location filename="../ImageConverterDialog.cpp" line="428"/>
         <source>Konvertiere (%1/%2): %3</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="457"/>
+        <location filename="../ImageConverterDialog.cpp" line="504"/>
         <source>Abgebrochen (%1 konvertiert)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="461"/>
+        <location filename="../ImageConverterDialog.cpp" line="508"/>
         <source>Fertig: %1 konvertiert, %2 Fehler</source>
         <translation>Terminé : %1 converti(s), %2 erreur(s)</translation>
     </message>
     <message>
-        <location filename="../ImageConverterDialog.cpp" line="330"/>
+        <location filename="../ImageConverterDialog.cpp" line="371"/>
         <source>Wird angehalten...</source>
         <translation>Arrêt en cours...</translation>
     </message>

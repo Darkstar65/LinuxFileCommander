@@ -79,6 +79,8 @@ void ImageConverterDialog::setupUi()
     mainLayout->addLayout(dstLayout);
 
     // 3. Dateimaske + Auswahlbuttons + Vorschau-Checkbox
+
+    // 3. Dateimaske + Auswahlbuttons
     QHBoxLayout *filterLayout = new QHBoxLayout();
     filterLayout->addWidget(new QLabel(tr("File mask:"), this));
     m_maskEdit = new QLineEdit(this);
@@ -87,18 +89,15 @@ void ImageConverterDialog::setupUi()
 
     m_selectAllBtn = new QPushButton(tr("Select All"), this);
     m_selectNoneBtn = new QPushButton(tr("Select None"), this);
-    m_previewCheckBox = new QCheckBox(tr("Vorschau"), this);
-    m_previewCheckBox->setChecked(true);
 
     filterLayout->addWidget(m_maskEdit);
     filterLayout->addSpacing(8);
     filterLayout->addWidget(m_selectAllBtn);
     filterLayout->addWidget(m_selectNoneBtn);
     filterLayout->addStretch(1);
-    filterLayout->addWidget(m_previewCheckBox);
     mainLayout->addLayout(filterLayout);
 
-    // 4. Hauptbereich: Dateiliste links, Bildvorschau rechts
+    // 4. Hauptbereich: Dateiliste links, Bildvorschau mit CheckBox rechts
     QHBoxLayout *centerLayout = new QHBoxLayout();
     centerLayout->setSpacing(10);
 
@@ -106,21 +105,63 @@ void ImageConverterDialog::setupUi()
     m_fileList->setSelectionMode(QAbstractItemView::SingleSelection);
     centerLayout->addWidget(m_fileList, 3);
 
-    QGroupBox *previewGroup = new QGroupBox(tr("Vorschau"), this);
-    QVBoxLayout *previewLayout = new QVBoxLayout(previewGroup);
-    m_previewImageLabel = new QLabel(tr("Keine Vorschau"), previewGroup);
+    QWidget *previewContainer = new QWidget(this);
+    QVBoxLayout *previewLayout = new QVBoxLayout(previewContainer);
+    previewLayout->setContentsMargins(0, 0, 0, 0);
+    previewLayout->setSpacing(4);
+
+    m_previewCheckBox = new QCheckBox(tr("Vorschau"), previewContainer);
+    m_previewCheckBox->setChecked(true);
+
+    m_previewImageLabel = new QLabel(tr("Keine Vorschau"), previewContainer);
     m_previewImageLabel->setAlignment(Qt::AlignCenter);
     m_previewImageLabel->setMinimumSize(280, 240);
     m_previewImageLabel->setStyleSheet("border: 1px solid #888888; background-color: #1e1e1e; color: #cccccc;");
 
-    m_previewInfoLabel = new QLabel(this);
+    m_previewInfoLabel = new QLabel(previewContainer);
     m_previewInfoLabel->setAlignment(Qt::AlignCenter);
 
+    previewLayout->addWidget(m_previewCheckBox);
     previewLayout->addWidget(m_previewImageLabel, 1);
     previewLayout->addWidget(m_previewInfoLabel);
-    centerLayout->addWidget(previewGroup, 2);
+    centerLayout->addWidget(previewContainer, 2);
 
     mainLayout->addLayout(centerLayout, 1);
+
+    m_progressBar = new QProgressBar(this);
+    m_progressBar->setRange(0, 100);
+    m_progressBar->setValue(0);
+    m_progressBar->setObjectName("converterProgressBar");
+
+    auto updateConverterProgressStyle = [this](int val)
+    {
+        bool overText = (val >= 48);
+        QString textColor = overText ? "#ffffff" : "#000000";
+
+        m_progressBar->setStyleSheet(QString(
+                                         "QProgressBar#converterProgressBar {"
+                                         "  border: 1px solid #888888;"
+                                         "  border-radius: 3px;"
+                                         "  text-align: center;"
+                                         "  font-weight: bold;"
+                                         "  color: %1;"
+                                         "  background-color: #e6e6e6;"
+                                         "}"
+                                         "QProgressBar#converterProgressBar::chunk {"
+                                         "  background-color: #2b7de9;"
+                                         "  border-radius: 2px;"
+                                         "}")
+                                         .arg(textColor));
+
+        QPalette pal = m_progressBar->palette();
+        pal.setColor(QPalette::Text, overText ? Qt::white : Qt::black);
+        pal.setColor(QPalette::HighlightedText, Qt::white);
+        m_progressBar->setPalette(pal);
+    };
+
+    connect(m_progressBar, &QProgressBar::valueChanged, this, updateConverterProgressStyle);
+    updateConverterProgressStyle(0);
+    mainLayout->addWidget(m_progressBar);
 
     // 5. Optionen: Zielformat + Verhalten bei vorhandenen Dateien
     QHBoxLayout *optionsLayout = new QHBoxLayout();
@@ -367,6 +408,9 @@ void ImageConverterDialog::onStartConversion()
     m_isRunning = true;
     m_cancelRequested = false;
     m_startBtn->setText(tr("Anhalten"));
+
+    m_progressBar->setRange(0, checkedItems.size());
+    m_progressBar->setValue(0);
     int successCount = 0;
     int errorCount = 0;
     for (int i = 0; i < checkedItems.size(); ++i)
@@ -385,6 +429,8 @@ void ImageConverterDialog::onStartConversion()
                                    .arg(i + 1)
                                    .arg(checkedItems.size())
                                    .arg(srcInfo.fileName()));
+        m_progressBar->setValue(i + 1);
+
         QApplication::processEvents();
         QString baseName = srcInfo.completeBaseName();
         QString dstPath = dir.filePath(baseName + "." + format);
@@ -448,6 +494,7 @@ void ImageConverterDialog::onStartConversion()
     }
     m_isRunning = false;
     m_startBtn->setText(tr("Konvertieren starten"));
+    m_progressBar->setValue(0);
     if (!wasPreviewChecked)
     {
         m_previewCheckBox->setChecked(false);
