@@ -55,15 +55,6 @@ int main(int argc, char *argv[])
         }
     }
 
-    /*
-    static QTranslator qtTranslator;
-    if (qtTranslator.load(QLocale(langCode), "qtbase", "_",
-                          QLibraryInfo::path(QLibraryInfo::TranslationsPath)))
-    {
-        app.installTranslator(&qtTranslator);
-    }
-    */
-
     QTranslator translator;
     QString qmPath = QString(":/i18n/lfc_%1.qm").arg(lang);
     if (translator.load(qmPath))
@@ -75,11 +66,6 @@ int main(int argc, char *argv[])
         {
             app.installTranslator(&qtTranslator);
         }
-
-        // if (lang == "he")
-        //{
-        //    app.setLayoutDirection(Qt::RightToLeft);
-        //}
     }
     else
     {

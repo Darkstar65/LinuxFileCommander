@@ -309,6 +309,7 @@ void MainWindow::setupMenus()
     m_toggleTerminalAct = viewMenu->addAction(tr("Integriertes Terminal"), this, &MainWindow::onToggleTerminal);
     m_toggleTerminalAct->setCheckable(true);
     m_toggleTerminalAct->setShortcut(QKeySequence(Qt::Key_F12));
+    /*
     viewMenu->addSeparator();
     QMenu *langMenu = viewMenu->addMenu(tr("Language"));
     QActionGroup *langGroup = new QActionGroup(this);
@@ -336,11 +337,42 @@ void MainWindow::setupMenus()
         act->setCheckable(true);
         act->setChecked(currentLang == entry.code);
         langGroup->addAction(act);
-        // connect(act, &QAction::triggered, this, [this, code = entry.code]()
-        //       { selectLanguage(code); });
+        connect(act, &QAction::triggered, this, [this, code = entry.code]()
+                { selectLanguage(code); });
+    }*/
+
+    QMenu *langMenu = menuBar()->addMenu(tr("Language"));
+    QActionGroup *langGroup = new QActionGroup(this);
+    QSettings settings("LinuxFileCommander", "MainWindow");
+    QString currentLang = settings.value("language", "auto").toString();
+
+    struct LangEntry
+    {
+        QString label;
+        QString code;
+    };
+
+    const QList<LangEntry> languages = {
+        {tr("System Default"), "auto"},
+        {"Deutsch", "de"},
+        {"English", "en"},
+        {"Français", "fr"},
+        {"Español", "es"},
+        {"Português", "pt"},
+        {"עברית (Hebräisch)", "he"},
+        {"简体中文 (Mandarin)", "zh_CN"},
+        {"日本語 (Japanisch)", "ja"}};
+
+    for (const LangEntry &entry : languages)
+    {
+        QAction *act = langMenu->addAction(entry.label);
+        act->setCheckable(true);
+        act->setChecked(currentLang == entry.code);
+        langGroup->addAction(act);
         connect(act, &QAction::triggered, this, [this, code = entry.code]()
                 { selectLanguage(code); });
     }
+
     QMenu *extrasMenu = menuBar()->addMenu(tr("&Extras"));
     extrasMenu->addAction(tr("Fotobetrachter / Diashow..."), this, &MainWindow::onOpenImageViewer);
     extrasMenu->addAction(tr("Videobetrachter..."), this, &MainWindow::onOpenVideoViewer);
@@ -822,15 +854,13 @@ void MainWindow::onF5Copy()
             QMetaObject::invokeMethod(this, [this, percent, currentFile]()
                                       {            
                                         m_progressBar->setValue(percent);
-                                        m_jobStatusLabel->setText(tr(("Verschiebe: %1")).arg(currentFile)); }, Qt::QueuedConnection);
+                                        m_jobStatusLabel->setText(tr("Kopiere: %1").arg(currentFile)); }, Qt::QueuedConnection);
         };
 
         FileJobResult result = FileWorker::copyItems(selected, targetDir, callbacks);
 
         QMetaObject::invokeMethod(this, [this, result]()
-        {
-            finishJobAndRefresh(result.success, result.cancelled, tr("Fehler beim Verschieben"), result.errorMessage);
-        }, Qt::QueuedConnection); })
+                                  { finishJobAndRefresh(result.success, result.cancelled, tr("Fehler beim Kopieren"), result.errorMessage); }, Qt::QueuedConnection); })
         .detach();
 }
 void MainWindow::onF6MoveRename()
